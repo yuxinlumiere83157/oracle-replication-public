@@ -1,0 +1,615 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "file://<workspace>/ops/run_manifest_schema.json",
+  "title": "run_manifest",
+  "description": "One per experiment run (PLAN.md P15 step 1): enables cross-session resume, recomputation and public-report traceability. Written to runs/<date>/<run_id>/run_manifest.json in the repo that ran it.",
+  "type": "object",
+  "required": [
+    "run_id",
+    "task_id",
+    "repo",
+    "commit",
+    "run_date",
+    "data",
+    "prompt",
+    "scorer",
+    "samples",
+    "model",
+    "settings",
+    "tokens",
+    "cost",
+    "refusals",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._-]+$"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "repo": {
+      "enum": [
+        "comp971-harness",
+        "oracle-replication"
+      ]
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "dirty_worktree": {
+      "type": "boolean"
+    },
+    "run_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "sha256"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      }
+    },
+    "prompt": {
+      "type": "object",
+      "required": [
+        "template_id",
+        "version",
+        "sha256"
+      ],
+      "properties": {
+        "template_id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        }
+      }
+    },
+    "scorer": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "sha256"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        }
+      }
+    },
+    "samples": {
+      "type": "object",
+      "required": [
+        "count",
+        "ids_sha256"
+      ],
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ids_sha256": {
+          "type": "string"
+        },
+        "ids_file": {
+          "type": "string"
+        },
+        "split": {
+          "enum": [
+            "development",
+            "validation",
+            "exploratory",
+            "smoke",
+            "n/a"
+          ]
+        }
+      }
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "requested_id",
+        "served_ids",
+        "provider",
+        "label"
+      ],
+      "properties": {
+        "requested_id": {
+          "type": "string"
+        },
+        "served_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Model IDs reported in responses; never substituted"
+        },
+        "provider": {
+          "type": "string"
+        },
+        "weights_revision": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "HF revision / quantisation / engine version for open models"
+        },
+        "label": {
+          "enum": [
+            "original-model-rerun",
+            "contemporary model",
+            "local anchor",
+            "mock",
+            "single-study-model"
+          ]
+        },
+        "fallbacks_enabled": {
+          "const": false
+        }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "required": [
+        "effort",
+        "temperature",
+        "max_tokens"
+      ],
+      "properties": {
+        "effort": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "temperature": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "thinking": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "batch": {
+          "type": "boolean"
+        }
+      }
+    },
+    "tokens": {
+      "type": "object",
+      "required": [
+        "input",
+        "billed_output"
+      ],
+      "properties": {
+        "input": {
+          "type": "integer"
+        },
+        "billed_output": {
+          "type": "integer",
+          "description": "includes thinking tokens"
+        },
+        "thinking": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "cache_read": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "batch_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cost": {
+      "type": "object",
+      "required": [
+        "estimated_usd",
+        "actual_usd"
+      ],
+      "properties": {
+        "estimated_usd": {
+          "type": "number"
+        },
+        "actual_usd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "budget_approval_file": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "refusals": {
+      "type": "object",
+      "required": [
+        "count"
+      ],
+      "properties": {
+        "count": {
+          "type": "integer"
+        },
+        "by_category": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "parse_failures": {
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "running",
+        "completed",
+        "failed",
+        "partial"
+      ]
+    },
+    "deviations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "$comment": "OPS-DIGEST-LOCK 2026-11-14 (MODEL-REV rec. 2): single-study-model runs must pin the frozen study record and record the API/SDK versions and request-body digests. FR2-MODEL F4 (2026-11-14, fields per MODEL-REV2's listing): requested model, record path and API version pinned; served_id_mismatch always present; sdk_version a real version string; request-body digests non-empty. MODEL-V2 2026-11-16 (owner 19:28 item 3): two pinned records; record 2 (study setting) or record 1, which only the A11 v1 sensitivity arm may name (task A11; study_arm v1-sensitivity when recorded).",
+      "if": {
+        "required": [
+          "model"
+        ],
+        "properties": {
+          "model": {
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "const": "single-study-model"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "settings": {
+            "required": [
+              "study_record",
+              "study_record_sha256",
+              "api_version",
+              "sdk_version"
+            ],
+            "properties": {
+              "study_record_sha256": {
+                "enum": [
+                  "952ff3b94e29058903d49f3fd1611354d9c03ea92e3dc5e4ea2d2bccb5db438b",
+                  "61ad62880a5acffba1192a7ffe17d3c3286dea4a0461a240e56406eaa09f0b7d"
+                ]
+              },
+              "study_record": {
+                "enum": [
+                  "config/study_model_v2.json",
+                  "config/study_model_v1.json"
+                ]
+              },
+              "api_version": {
+                "const": "2026-10-21"
+              },
+              "sdk_version": {
+                "type": "string",
+                "minLength": 1,
+                "not": {
+                  "const": "unknown"
+                }
+              },
+              "study_arm": {
+                "enum": [
+                  "study-setting",
+                  "v1-sensitivity"
+                ]
+              }
+            }
+          },
+          "prompt": {
+            "required": [
+              "submitted_request_bodies"
+            ],
+            "properties": {
+              "submitted_request_bodies": {
+                "type": "object",
+                "required": [
+                  "sha256_by_custom_id"
+                ],
+                "properties": {
+                  "sha256_by_custom_id": {
+                    "type": "object",
+                    "minProperties": 1
+                  }
+                }
+              }
+            }
+          },
+          "model": {
+            "required": [
+              "served_id_mismatch"
+            ],
+            "properties": {
+              "requested_id": {
+                "const": "claude-sonnet-5-5"
+              },
+              "served_id_mismatch": {
+                "type": "object",
+                "required": [
+                  "count",
+                  "custom_ids",
+                  "refusals"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "$comment": "MODEL-V2: record 1 is named only by the A11 v1 sensitivity arm, with its own path; MODEL-V2-REV (review finding 4): study_arm required, and the record's request settings tied to it (thinking type, effort, max_tokens); finding 6: tokens.thinking (the summed usage.output_tokens_details.thinking_tokens) required as an integer; MODEL-V2-REV follow-up (orchestrator 2026-11-16): these record-specific requirements apply only to COMP971 study-model runs (repo comp971-harness, or a COMP971 study task id); every other manifest, oracle-replication's included, is checked only by the first clause, as before",
+      "if": {
+        "required": [
+          "model"
+        ],
+        "properties": {
+          "model": {
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "const": "single-study-model"
+              }
+            }
+          },
+          "settings": {
+            "required": [
+              "study_record_sha256"
+            ],
+            "properties": {
+              "study_record_sha256": {
+                "const": "61ad62880a5acffba1192a7ffe17d3c3286dea4a0461a240e56406eaa09f0b7d"
+              }
+            }
+          }
+        },
+        "anyOf": [
+          {
+            "required": [
+              "repo"
+            ],
+            "properties": {
+              "repo": {
+                "const": "comp971-harness"
+              }
+            }
+          },
+          {
+            "required": [
+              "task_id"
+            ],
+            "properties": {
+              "task_id": {
+                "enum": [
+                  "A9",
+                  "A-LEAK-step4",
+                  "P7-step4",
+                  "A11",
+                  "STUDY-COLLECTION"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "then": {
+        "properties": {
+          "task_id": {
+            "const": "A11"
+          },
+          "settings": {
+            "properties": {
+              "study_record": {
+                "const": "config/study_model_v1.json"
+              },
+              "study_arm": {
+                "const": "v1-sensitivity"
+              },
+              "thinking": {
+                "const": "between_tools"
+              },
+              "effort": {
+                "const": "high"
+              },
+              "max_tokens": {
+                "const": 8192
+              }
+            },
+            "required": [
+              "study_arm",
+              "thinking",
+              "effort",
+              "max_tokens"
+            ]
+          },
+          "tokens": {
+            "required": [
+              "thinking"
+            ],
+            "properties": {
+              "thinking": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "$comment": "MODEL-V2: record 2 (the study setting) with its own path; MODEL-V2-REV (review finding 4): study_arm required, and the record's request settings tied to it (thinking type, effort, max_tokens); finding 6: tokens.thinking (the summed usage.output_tokens_details.thinking_tokens) required as an integer; MODEL-V2-REV follow-up (orchestrator 2026-11-16): these record-specific requirements apply only to COMP971 study-model runs (repo comp971-harness, or a COMP971 study task id); every other manifest, oracle-replication's included, is checked only by the first clause, as before",
+      "if": {
+        "required": [
+          "model"
+        ],
+        "properties": {
+          "model": {
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "const": "single-study-model"
+              }
+            }
+          },
+          "settings": {
+            "required": [
+              "study_record_sha256"
+            ],
+            "properties": {
+              "study_record_sha256": {
+                "const": "952ff3b94e29058903d49f3fd1611354d9c03ea92e3dc5e4ea2d2bccb5db438b"
+              }
+            }
+          }
+        },
+        "anyOf": [
+          {
+            "required": [
+              "repo"
+            ],
+            "properties": {
+              "repo": {
+                "const": "comp971-harness"
+              }
+            }
+          },
+          {
+            "required": [
+              "task_id"
+            ],
+            "properties": {
+              "task_id": {
+                "enum": [
+                  "A9",
+                  "A-LEAK-step4",
+                  "P7-step4",
+                  "A11",
+                  "STUDY-COLLECTION"
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "then": {
+        "properties": {
+          "settings": {
+            "properties": {
+              "study_record": {
+                "const": "config/study_model_v2.json"
+              },
+              "study_arm": {
+                "const": "study-setting"
+              },
+              "thinking": {
+                "const": "adaptive"
+              },
+              "effort": {
+                "const": "high"
+              },
+              "max_tokens": {
+                "const": 8192
+              }
+            },
+            "required": [
+              "study_arm",
+              "thinking",
+              "effort",
+              "max_tokens"
+            ]
+          },
+          "tokens": {
+            "required": [
+              "thinking"
+            ],
+            "properties": {
+              "thinking": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

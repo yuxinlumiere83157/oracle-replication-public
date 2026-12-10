@@ -1,0 +1,5 @@
+scribejava CC+CA: n=692 assert_var_not_in_prefix=0.00 | CC+WA: n=135 assert_var_not_in_prefix=0.00 | WC+CA: n=340 assert_var_not_in_prefix=0.01 | WC+WA: n=29 assert_var_not_in_prefix=0.24
+commons_weaver_2_0_src CC+CA: n=169 assert_var_not_in_prefix=0.00 | CC+WA: n=290 assert_var_not_in_prefix=0.03 | WC+CA: n=375 assert_var_not_in_prefix=0.00 | WC+WA: n=290 assert_var_not_in_prefix=0.78
+commons_collections4_4_4_src CC+CA: n=1284 assert_var_not_in_prefix=0.00 | CC+WA: n=267 assert_var_not_in_prefix=0.00 | WC+CA: n=567 assert_var_not_in_prefix=0.00 | WC+WA: n=267 assert_var_not_in_prefix=0.43
+commons_rng_1_4_src CC+CA: n=1261 assert_var_not_in_prefix=0.00 | CC+WA: n=1647 assert_var_not_in_prefix=0.02 | WC+CA: n=1117 assert_var_not_in_prefix=0.00 | WC+WA: n=1647 assert_var_not_in_prefix=0.70
+commons_validator_1_7 CC+CA: n=2228 assert_var_not_in_prefix=0.00 | CC+WA: n=1519 assert_var_not_in_prefix=0.01 | WC+CA: n=1156 assert_var_not_in_prefix=0.00 | WC+WA: n=1519 assert_var_not_in_prefix=0.87

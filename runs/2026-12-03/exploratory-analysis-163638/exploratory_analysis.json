@@ -1,0 +1,1403 @@
+{"label": "Exploratory (X-FORMAT, template cls-x1, decode rule x1; written after the cls-v2 pilot gates failed): outside the registered analysis. Sonnet 5.5 and Fable 5.2 remain not measured (D24).",
+ "deviation": "D29",
+ "template": "cls-x1",
+ "decode_rule": "x1",
+ "gate_name": "X-gate (H2 limits, exploratory)",
+ "steps": {
+  "xfmt-pilot-sonnet": {
+   "batch": "xfmt-pilot-sonnet",
+   "model": "anthropic/claude-sonnet-5-5",
+   "state": "settled",
+   "record": "runs/2026-12-03/exploratory/xfmt-pilot-sonnet/batch_result.json",
+   "x_gate": {
+    "pilot": true
+   },
+   "validity": {
+    "pilot": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     }
+    ]
+   },
+   "reading": null,
+   "reading_withheld": "X1: validity only (X-REV C3)"
+  },
+  "xfmt-pilot-fable": {
+   "batch": "xfmt-pilot-fable",
+   "model": "anthropic/claude-fable-5-2",
+   "state": "settled",
+   "record": "runs/2026-12-03/exploratory/xfmt-pilot-fable/batch_result.json",
+   "x_gate": {
+    "pilot": true
+   },
+   "validity": {
+    "pilot": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 1,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 2,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 3,
+      "requests": 13,
+      "answered": 13,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 13
+     }
+    ]
+   },
+   "reading": null,
+   "reading_withheld": "X1: validity only (X-REV C3)"
+  },
+  "xfmt-main-sonnet": {
+   "batch": "xfmt-main-sonnet",
+   "model": "anthropic/claude-sonnet-5-5",
+   "state": "settled",
+   "record": "runs/2026-12-03/exploratory/xfmt-main-sonnet/batch_result.json",
+   "x_gate": {
+    "main": true,
+    "repeat": true
+   },
+   "validity": {
+    "main": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "requests": 300,
+      "answered": 299,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 1,
+      "error": 0,
+      "coverage": 0.996667,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "requests": 300,
+      "answered": 299,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 1,
+      "error": 0,
+      "coverage": 0.996667,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 1,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 2,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 3,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "requests": 300,
+      "answered": 299,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 1,
+      "error": 0,
+      "coverage": 0.996667,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 1,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 2,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 3,
+      "requests": 300,
+      "answered": 300,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 300
+     }
+    ],
+    "repeat": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "requests": 30,
+      "answered": 30,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 30
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "requests": 30,
+      "answered": 30,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 30
+     }
+    ]
+   },
+   "reading": {
+    "cells": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "n": 300,
+      "hits": 285,
+      "acc_all": 0.95,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.95,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "n": 300,
+      "hits": 276,
+      "acc_all": 0.92,
+      "acc_all_denominator": 300,
+      "answered": 299,
+      "acc_valid": 0.923077,
+      "acc_valid_denominator": 299,
+      "coverage": 0.996667
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "n": 300,
+      "hits": 290,
+      "acc_all": 0.966667,
+      "acc_all_denominator": 300,
+      "answered": 299,
+      "acc_valid": 0.9699,
+      "acc_valid_denominator": 299,
+      "coverage": 0.996667
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 1,
+      "n": 300,
+      "hits": 229,
+      "acc_all": 0.763333,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.763333,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 2,
+      "n": 300,
+      "hits": 226,
+      "acc_all": 0.753333,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.753333,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 3,
+      "n": 300,
+      "hits": 259,
+      "acc_all": 0.863333,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.863333,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "n": 300,
+      "hits": 237,
+      "acc_all": 0.79,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.79,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "n": 300,
+      "hits": 236,
+      "acc_all": 0.786667,
+      "acc_all_denominator": 300,
+      "answered": 299,
+      "acc_valid": 0.789298,
+      "acc_valid_denominator": 299,
+      "coverage": 0.996667
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "n": 300,
+      "hits": 207,
+      "acc_all": 0.69,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.69,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 1,
+      "n": 300,
+      "hits": 270,
+      "acc_all": 0.9,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.9,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 2,
+      "n": 300,
+      "hits": 271,
+      "acc_all": 0.903333,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.903333,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 3,
+      "n": 300,
+      "hits": 274,
+      "acc_all": 0.913333,
+      "acc_all_denominator": 300,
+      "answered": 300,
+      "acc_valid": 0.913333,
+      "acc_valid_denominator": 300,
+      "coverage": 1.0
+     }
+    ],
+    "paired_difference": {
+     "definition": "CC+CA - WC+CA per pair, PV1-PV3, repository mean (protocol \u00a73.1), one-stage bootstrap over repositories",
+     "all": {
+      "caption": "exploratory estimate",
+      "estimate": 0.1902599715099715,
+      "interval_95": [
+       0.12989672364672364,
+       0.2551660434472934
+      ],
+      "pairs": 300,
+      "repositories": 24
+     },
+     "valid": {
+      "caption": "exploratory estimate",
+      "estimate": 0.1902599715099715,
+      "interval_95": [
+       0.12989672364672364,
+       0.2551660434472934
+      ],
+      "pairs": 300,
+      "repositories": 24
+     }
+    }
+   },
+   "repeat_agreement": {
+    "caption": "exploratory estimate",
+    "items": 60,
+    "same_outcome_and_label": 58,
+    "share": 0.966667
+   }
+  },
+  "xfmt-main-fable": {
+   "batch": "xfmt-main-fable",
+   "model": "anthropic/claude-fable-5-2",
+   "state": "settled",
+   "record": "runs/2026-12-03/exploratory/xfmt-main-fable/batch_result.json",
+   "x_gate": {
+    "main": true,
+    "repeat": true
+   },
+   "validity": {
+    "main": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 1,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 2,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 3,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 1,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 2,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 3,
+      "requests": 96,
+      "answered": 96,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 96
+     }
+    ],
+    "repeat": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "requests": 30,
+      "answered": 30,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 30
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "requests": 30,
+      "answered": 30,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 30
+     }
+    ]
+   },
+   "reading": {
+    "cells": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "n": 96,
+      "hits": 95,
+      "acc_all": 0.989583,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.989583,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "n": 96,
+      "hits": 94,
+      "acc_all": 0.979167,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.979167,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "n": 96,
+      "hits": 94,
+      "acc_all": 0.979167,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.979167,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 1,
+      "n": 96,
+      "hits": 81,
+      "acc_all": 0.84375,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.84375,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 2,
+      "n": 96,
+      "hits": 78,
+      "acc_all": 0.8125,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.8125,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "CC+WA",
+      "pv": 3,
+      "n": 96,
+      "hits": 87,
+      "acc_all": 0.90625,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.90625,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "n": 96,
+      "hits": 80,
+      "acc_all": 0.833333,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.833333,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "n": 96,
+      "hits": 83,
+      "acc_all": 0.864583,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.864583,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "n": 96,
+      "hits": 81,
+      "acc_all": 0.84375,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.84375,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 1,
+      "n": 96,
+      "hits": 88,
+      "acc_all": 0.916667,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.916667,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 2,
+      "n": 96,
+      "hits": 85,
+      "acc_all": 0.885417,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.885417,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+WA",
+      "pv": 3,
+      "n": 96,
+      "hits": 87,
+      "acc_all": 0.90625,
+      "acc_all_denominator": 96,
+      "answered": 96,
+      "acc_valid": 0.90625,
+      "acc_valid_denominator": 96,
+      "coverage": 1.0
+     }
+    ],
+    "paired_difference": {
+     "definition": "CC+CA - WC+CA per pair, PV1-PV3, repository mean (protocol \u00a73.1), one-stage bootstrap over repositories",
+     "all": {
+      "caption": "exploratory estimate",
+      "estimate": 0.13541666666666666,
+      "interval_95": [
+       0.06597222222222221,
+       0.21527777777777776
+      ],
+      "pairs": 96,
+      "repositories": 24
+     },
+     "valid": {
+      "caption": "exploratory estimate",
+      "estimate": 0.13541666666666666,
+      "interval_95": [
+       0.06597222222222221,
+       0.21527777777777776
+      ],
+      "pairs": 96,
+      "repositories": 24
+     }
+    }
+   },
+   "repeat_agreement": {
+    "caption": "exploratory estimate",
+    "items": 60,
+    "same_outcome_and_label": 59,
+    "share": 0.983333
+   }
+  },
+  "xfmt-ext-sonnet": {
+   "batch": "xfmt-ext-sonnet",
+   "model": "anthropic/claude-sonnet-5-5",
+   "state": "settled",
+   "record": "runs/2026-12-03/exploratory/xfmt-ext-sonnet/batch_result.json",
+   "x_gate": {
+    "ext1000": true
+   },
+   "validity": {
+    "ext1000": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "requests": 624,
+      "answered": 623,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 1,
+      "error": 0,
+      "coverage": 0.998397,
+      "coverage_denominator": 624
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "requests": 624,
+      "answered": 622,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 2,
+      "error": 0,
+      "coverage": 0.996795,
+      "coverage_denominator": 624
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "requests": 624,
+      "answered": 624,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 624
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "requests": 624,
+      "answered": 622,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 2,
+      "error": 0,
+      "coverage": 0.996795,
+      "coverage_denominator": 624
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "requests": 624,
+      "answered": 622,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 2,
+      "error": 0,
+      "coverage": 0.996795,
+      "coverage_denominator": 624
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "requests": 624,
+      "answered": 624,
+      "unparsed": 0,
+      "refusal": 0,
+      "truncated": 0,
+      "error": 0,
+      "coverage": 1.0,
+      "coverage_denominator": 624
+     }
+    ]
+   },
+   "reading": {
+    "cells": [
+     {
+      "scenario": "CC+CA",
+      "pv": 1,
+      "n": 624,
+      "hits": 593,
+      "acc_all": 0.950321,
+      "acc_all_denominator": 624,
+      "answered": 623,
+      "acc_valid": 0.951846,
+      "acc_valid_denominator": 623,
+      "coverage": 0.998397
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 2,
+      "n": 624,
+      "hits": 582,
+      "acc_all": 0.932692,
+      "acc_all_denominator": 624,
+      "answered": 622,
+      "acc_valid": 0.935691,
+      "acc_valid_denominator": 622,
+      "coverage": 0.996795
+     },
+     {
+      "scenario": "CC+CA",
+      "pv": 3,
+      "n": 624,
+      "hits": 602,
+      "acc_all": 0.964744,
+      "acc_all_denominator": 624,
+      "answered": 624,
+      "acc_valid": 0.964744,
+      "acc_valid_denominator": 624,
+      "coverage": 1.0
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 1,
+      "n": 624,
+      "hits": 504,
+      "acc_all": 0.807692,
+      "acc_all_denominator": 624,
+      "answered": 622,
+      "acc_valid": 0.810289,
+      "acc_valid_denominator": 622,
+      "coverage": 0.996795
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 2,
+      "n": 624,
+      "hits": 501,
+      "acc_all": 0.802885,
+      "acc_all_denominator": 624,
+      "answered": 622,
+      "acc_valid": 0.805466,
+      "acc_valid_denominator": 622,
+      "coverage": 0.996795
+     },
+     {
+      "scenario": "WC+CA",
+      "pv": 3,
+      "n": 624,
+      "hits": 462,
+      "acc_all": 0.740385,
+      "acc_all_denominator": 624,
+      "answered": 624,
+      "acc_valid": 0.740385,
+      "acc_valid_denominator": 624,
+      "coverage": 1.0
+     }
+    ],
+    "paired_difference": {
+     "definition": "CC+CA - WC+CA per pair, PV1-PV3, repository mean (protocol \u00a73.1), one-stage bootstrap over repositories",
+     "all": {
+      "caption": "exploratory estimate",
+      "estimate": 0.1655982905982906,
+      "interval_95": [
+       0.11004273504273504,
+       0.22382478632478633
+      ],
+      "pairs": 624,
+      "repositories": 24
+     },
+     "valid": {
+      "caption": "exploratory estimate",
+      "estimate": 0.1658653846153846,
+      "interval_95": [
+       0.11004273504273504,
+       0.22436565170940162
+      ],
+      "pairs": 624,
+      "repositories": 24
+     }
+    }
+   }
+  }
+ },
+ "main_plus_extension_sonnet": {
+  "cells": [
+   {
+    "scenario": "CC+CA",
+    "pv": 1,
+    "n": 924,
+    "hits": 878,
+    "acc_all": 0.950216,
+    "acc_all_denominator": 924,
+    "answered": 923,
+    "acc_valid": 0.951246,
+    "acc_valid_denominator": 923,
+    "coverage": 0.998918
+   },
+   {
+    "scenario": "CC+CA",
+    "pv": 2,
+    "n": 924,
+    "hits": 858,
+    "acc_all": 0.928571,
+    "acc_all_denominator": 924,
+    "answered": 921,
+    "acc_valid": 0.931596,
+    "acc_valid_denominator": 921,
+    "coverage": 0.996753
+   },
+   {
+    "scenario": "CC+CA",
+    "pv": 3,
+    "n": 924,
+    "hits": 892,
+    "acc_all": 0.965368,
+    "acc_all_denominator": 924,
+    "answered": 923,
+    "acc_valid": 0.966414,
+    "acc_valid_denominator": 923,
+    "coverage": 0.998918
+   },
+   {
+    "scenario": "CC+WA",
+    "pv": 1,
+    "n": 300,
+    "hits": 229,
+    "acc_all": 0.763333,
+    "acc_all_denominator": 300,
+    "answered": 300,
+    "acc_valid": 0.763333,
+    "acc_valid_denominator": 300,
+    "coverage": 1.0
+   },
+   {
+    "scenario": "CC+WA",
+    "pv": 2,
+    "n": 300,
+    "hits": 226,
+    "acc_all": 0.753333,
+    "acc_all_denominator": 300,
+    "answered": 300,
+    "acc_valid": 0.753333,
+    "acc_valid_denominator": 300,
+    "coverage": 1.0
+   },
+   {
+    "scenario": "CC+WA",
+    "pv": 3,
+    "n": 300,
+    "hits": 259,
+    "acc_all": 0.863333,
+    "acc_all_denominator": 300,
+    "answered": 300,
+    "acc_valid": 0.863333,
+    "acc_valid_denominator": 300,
+    "coverage": 1.0
+   },
+   {
+    "scenario": "WC+CA",
+    "pv": 1,
+    "n": 924,
+    "hits": 741,
+    "acc_all": 0.801948,
+    "acc_all_denominator": 924,
+    "answered": 922,
+    "acc_valid": 0.803688,
+    "acc_valid_denominator": 922,
+    "coverage": 0.997835
+   },
+   {
+    "scenario": "WC+CA",
+    "pv": 2,
+    "n": 924,
+    "hits": 737,
+    "acc_all": 0.797619,
+    "acc_all_denominator": 924,
+    "answered": 921,
+    "acc_valid": 0.800217,
+    "acc_valid_denominator": 921,
+    "coverage": 0.996753
+   },
+   {
+    "scenario": "WC+CA",
+    "pv": 3,
+    "n": 924,
+    "hits": 669,
+    "acc_all": 0.724026,
+    "acc_all_denominator": 924,
+    "answered": 924,
+    "acc_valid": 0.724026,
+    "acc_valid_denominator": 924,
+    "coverage": 1.0
+   },
+   {
+    "scenario": "WC+WA",
+    "pv": 1,
+    "n": 300,
+    "hits": 270,
+    "acc_all": 0.9,
+    "acc_all_denominator": 300,
+    "answered": 300,
+    "acc_valid": 0.9,
+    "acc_valid_denominator": 300,
+    "coverage": 1.0
+   },
+   {
+    "scenario": "WC+WA",
+    "pv": 2,
+    "n": 300,
+    "hits": 271,
+    "acc_all": 0.903333,
+    "acc_all_denominator": 300,
+    "answered": 300,
+    "acc_valid": 0.903333,
+    "acc_valid_denominator": 300,
+    "coverage": 1.0
+   },
+   {
+    "scenario": "WC+WA",
+    "pv": 3,
+    "n": 300,
+    "hits": 274,
+    "acc_all": 0.913333,
+    "acc_all_denominator": 300,
+    "answered": 300,
+    "acc_valid": 0.913333,
+    "acc_valid_denominator": 300,
+    "coverage": 1.0
+   }
+  ],
+  "paired_difference": {
+   "definition": "CC+CA - WC+CA per pair, PV1-PV3, repository mean (protocol \u00a73.1), one-stage bootstrap over repositories",
+   "all": {
+    "caption": "exploratory estimate",
+    "estimate": 0.17360173939121307,
+    "interval_95": [
+     0.11787608711950819,
+     0.23151100239916025
+    ],
+    "pairs": 924,
+    "repositories": 24
+   },
+   "valid": {
+    "caption": "exploratory estimate",
+    "estimate": 0.17378448792922477,
+    "interval_95": [
+     0.11787608711950819,
+     0.2317169459439196
+    ],
+    "pairs": 924,
+    "repositories": 24
+   }
+  }
+ }
+}

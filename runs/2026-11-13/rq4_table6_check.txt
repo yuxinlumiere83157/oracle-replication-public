@@ -1,0 +1,13 @@
+model	PV	LLM_MS_mean	EvoSuite_MS_mean	n_repos
+GPT-3.5-Turbo	MUT + TP	19.92	17.56	24
+GPT-3.5-Turbo	Docstring + MUT + TP	18.01	17.28	24
+GPT-3.5-Turbo	CUT + Docstring + MUT + TP	19.37	17.11	24
+GPT-4o-mini	MUT + TP	18.76	19.84	24
+GPT-4o-mini	Docstring + MUT + TP	18.76	18.74	24
+GPT-4o-mini	CUT + Docstring + MUT + TP	19.77	19.16	24
+Codestral	MUT + TP	20.58	19.61	24
+Codestral	Docstring + MUT + TP	19.82	18.68	24
+Codestral	CUT + Docstring + MUT + TP	20.61	19.51	24
+DeepSeek V3	MUT + TP	18.70	18.36	24
+DeepSeek V3	Docstring + MUT + TP	18.55	18.43	24
+DeepSeek V3	CUT + Docstring + MUT + TP	19.57	18.75	24

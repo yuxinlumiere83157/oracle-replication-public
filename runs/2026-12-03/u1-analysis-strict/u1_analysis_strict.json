@@ -1,0 +1,225 @@
+{
+ "analysis": "U1: protocol \u00a73.4 paid-tier unpaired run, Haiku 5.5, cls-v2 (DD-126, D28) - strict twin",
+ "caption": "descriptive (\u00a73.4), no statement; strict twin (protocol 9 H2(a) item 9), computed by a driver option written after the outcome (DD-130); exploratory",
+ "registered_code": {
+  "scripts/layer2_analyse.py": "8874da5",
+  "oracle_cls/layer2.py": "4537a4c"
+ },
+ "decoder_sha8": "b43428f1",
+ "set_complete": true,
+ "subruns_final": 31,
+ "subruns": 31,
+ "validity": {
+  "CC+CA PV1": {
+   "answered": 20785,
+   "unparsed": 242,
+   "truncated": 98
+  },
+  "WC+CA PV1": {
+   "answered": 21693,
+   "unparsed": 201,
+   "truncated": 88
+  },
+  "CC+CA PV2": {
+   "answered": 20904,
+   "truncated": 71,
+   "unparsed": 150
+  },
+  "WC+CA PV2": {
+   "answered": 21808,
+   "unparsed": 127,
+   "truncated": 47
+  },
+  "CC+CA PV3": {
+   "answered": 20811,
+   "truncated": 132,
+   "unparsed": 182
+  },
+  "WC+CA PV3": {
+   "answered": 21847,
+   "unparsed": 89,
+   "truncated": 46
+  }
+ },
+ "denominators": {
+  "CC+CA PV1": {
+   "n_total": 21125,
+   "n_nonerror": 21125,
+   "n_answered": 20785
+  },
+  "CC+CA PV2": {
+   "n_total": 21125,
+   "n_nonerror": 21125,
+   "n_answered": 20904
+  },
+  "CC+CA PV3": {
+   "n_total": 21125,
+   "n_nonerror": 21125,
+   "n_answered": 20811
+  },
+  "WC+CA PV1": {
+   "n_total": 21982,
+   "n_nonerror": 21982,
+   "n_answered": 21693
+  },
+  "WC+CA PV2": {
+   "n_total": 21982,
+   "n_nonerror": 21982,
+   "n_answered": 21808
+  },
+  "WC+CA PV3": {
+   "n_total": 21982,
+   "n_nonerror": 21982,
+   "n_answered": 21847
+  }
+ },
+ "decode_gate": {
+  "passed": true,
+  "pending_unique_answers": 0,
+  "failed_cells": 0,
+  "role": "strict set-level gate (\u00a79 H2(a) item 9: reported beside the model-audited gate)"
+ },
+ "strict_twin": "strict twin (protocol 9 H2(a) item 9), computed by a driver option written after the outcome (DD-130); exploratory",
+ "exploratory": true,
+ "decode_basis": "model marks counted as unparsed",
+ "rows_folder": "sens-ownerrows-b43428f1/ (make rescore-strict)",
+ "gate_outcome": "(a) passed",
+ "h2_passed": true,
+ "cells": {
+  "CC+CA PV1": {
+   "acc_all": 54.268421028987156,
+   "acc_valid": 55.20813662454578,
+   "ci": [
+    48.72332298885167,
+    60.10826894373589
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "WC+CA PV1": {
+   "acc_all": 41.945737162802885,
+   "acc_valid": 42.56936701775306,
+   "ci": [
+    35.38756927064602,
+    48.57906960595918
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "CC+CA PV2": {
+   "acc_all": 57.29617539182602,
+   "acc_valid": 57.96574694258146,
+   "ci": [
+    52.11431656916944,
+    62.50820530704148
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "WC+CA PV2": {
+   "acc_all": 44.95698999803795,
+   "acc_valid": 45.37357581275432,
+   "ci": [
+    38.37169056161417,
+    51.28542926512684
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "CC+CA PV3": {
+   "acc_all": 73.5459404285802,
+   "acc_valid": 74.53343578472233,
+   "ci": [
+    69.34035497587438,
+    77.71055792982624
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "WC+CA PV3": {
+   "acc_all": 54.43270898947057,
+   "acc_valid": 54.774674181191486,
+   "ci": [
+    48.85381470628024,
+    59.88907595700695
+   ],
+   "complete": true,
+   "n_repos": 24
+  }
+ },
+ "delta_by_pv": {
+  "PV1": {
+   "delta": 12.322683866184272,
+   "ci": [
+    8.034766761831968,
+    16.720289752614534
+   ],
+   "ci_valid": [
+    8.23392073589155,
+    17.097775760097733
+   ],
+   "complete": true,
+   "delta_valid": 12.638769606792724
+  },
+  "PV2": {
+   "delta": 12.339185393788075,
+   "ci": [
+    8.00849362157272,
+    16.602148838473983
+   ],
+   "ci_valid": [
+    8.20153681170778,
+    16.86252327478516
+   ],
+   "complete": true,
+   "delta_valid": 12.59217112982714
+  },
+  "PV3": {
+   "delta": 19.113231439109622,
+   "ci": [
+    12.719299956673716,
+    25.88087806694045
+   ],
+   "ci_valid": [
+    13.484606606301206,
+    26.456676655106858
+   ],
+   "complete": true,
+   "delta_valid": 19.758761603530857
+  }
+ },
+ "primary": {
+  "delta": 14.591700233027325,
+  "ci": [
+   10.31175534604957,
+   18.753737080255252
+  ],
+  "ci_valid": [
+   10.634842510524253,
+   19.175276088653728
+  ],
+  "delta_valid": 14.996567446716908
+ },
+ "comparator": {
+  "delta": 13.48313510820601,
+  "delta_fraction": 0.1348313510820601,
+  "source": "driver recomputation",
+  "n_pairs_design": 1000,
+  "n_pairs": 1000,
+  "runs": [
+   "runs/2026-12-02/paid/expand-haiku/main/run",
+   "runs/2026-12-02/paid/expand-haiku/ext1000/run"
+  ],
+  "decoder_sha8": "b43428f1",
+  "rule": "protocol \u00a73.1, oracle_cls.stats.pair_scores + estimate, acc_all, PV1-PV3, stages main + ext1000",
+  "rows_from": "sens-ownerrows-b43428f1/ of each run",
+  "caption": "strict twin (protocol 9 H2(a) item 9), computed by a driver option written after the outcome (DD-130); exploratory"
+ },
+ "difference": {
+  "value": 1.1085651248213146,
+  "interval": null,
+  "caption": "exploratory: comparator pooled by driver code of 2026-12-02 (DD-126, later selection code); strict twin (protocol 9 H2(a) item 9), computed by a driver option written after the outcome (DD-130); exploratory",
+  "exploratory": true,
+  "rule": "U1 primary \u0394 (acc_all) minus the comparator's paired \u0394 (acc_all); one descriptive subtraction, no interval (D28)"
+ }
+}

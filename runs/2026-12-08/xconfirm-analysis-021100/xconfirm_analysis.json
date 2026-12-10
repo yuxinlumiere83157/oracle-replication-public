@@ -1,0 +1,299 @@
+{
+ "labels": [
+  "Registered follow-up with an adjusted answer format (cls-x1): Fable 5.2 under template cls-x1 and decode rule x1 with the X-FORMAT settings, on pairs never sent to Fable 5.2 in any X-FORMAT run, most of them answered by Sonnet 5.5 in its X-FORMAT discovery runs, chosen by a fixed hash order; registered in commit 8b1d5cd9c1ae7e464ab7a4963610f0e7c85989db before its first request (DD-137); reported on its own.",
+  "The X-FORMAT discovery figures (seven steps, 3 to 7 December 2026) stay exploratory, outside the registered analysis, and are not pooled with this sample.",
+  "Under the registered template cls-v2, Sonnet 5.5 and Fable 5.2 remain not measured (D24); this follow-up does not change that record.",
+  "Protocol \u00a75.2 registers the ext1000 items for Haiku 5.5 only; the Fable 5.2 rows on them belong to this follow-up alone.",
+  "Sonnet 5.5 is not in the registered follow-up: only 47 pairs were never sent to it in an X-FORMAT run, too few for a useful sample (MDE 16.4\u201316.8 points against the registered 11.3), and no item was reused."
+ ],
+ "record": "runs/2026-12-08/xconfirm/xconf-fable/batch_result.json",
+ "outcome": "complete",
+ "n_pairs": 288,
+ "registration_commit": "8b1d5cd9c1ae7e464ab7a4963610f0e7c85989db",
+ "mode": "real",
+ "dd": "DD-137",
+ "deviation": "D31",
+ "not_computed": "Not computed: no pooling with any X-FORMAT discovery run; no difference or test against the discovery estimates; no Sonnet-against-Fable figure; no comparison with the registered Haiku 5.5 or Opus 5.5 rows, the comparator, layer 2, cls-v2 runs or the paper; no per-repository or per-stage statement; no tier ordering.",
+ "gate": {
+  "name": "XC gate (H2 limits (b)-(e))",
+  "passed": true,
+  "failed_cells": 0,
+  "empty_cells": 0,
+  "max_parse_fail": 0.05,
+  "max_truncation": 0.05,
+  "max_error_share": 0.05,
+  "cells": [
+   {
+    "model": "anthropic/claude-fable-5-2",
+    "pv": 1,
+    "scenario": "CC+CA",
+    "n": 288,
+    "parse_fail_rate": 0.0,
+    "truncation_rate": 0.0,
+    "refusal_rate": 0.0,
+    "errors": 0,
+    "fails": []
+   },
+   {
+    "model": "anthropic/claude-fable-5-2",
+    "pv": 1,
+    "scenario": "WC+CA",
+    "n": 288,
+    "parse_fail_rate": 0.0,
+    "truncation_rate": 0.0,
+    "refusal_rate": 0.0,
+    "errors": 0,
+    "fails": []
+   },
+   {
+    "model": "anthropic/claude-fable-5-2",
+    "pv": 2,
+    "scenario": "CC+CA",
+    "n": 288,
+    "parse_fail_rate": 0.0,
+    "truncation_rate": 0.0,
+    "refusal_rate": 0.0,
+    "errors": 0,
+    "fails": []
+   },
+   {
+    "model": "anthropic/claude-fable-5-2",
+    "pv": 2,
+    "scenario": "WC+CA",
+    "n": 288,
+    "parse_fail_rate": 0.0,
+    "truncation_rate": 0.0,
+    "refusal_rate": 0.0,
+    "errors": 0,
+    "fails": []
+   },
+   {
+    "model": "anthropic/claude-fable-5-2",
+    "pv": 3,
+    "scenario": "CC+CA",
+    "n": 288,
+    "parse_fail_rate": 0.0,
+    "truncation_rate": 0.0,
+    "refusal_rate": 0.0,
+    "errors": 0,
+    "fails": []
+   },
+   {
+    "model": "anthropic/claude-fable-5-2",
+    "pv": 3,
+    "scenario": "WC+CA",
+    "n": 288,
+    "parse_fail_rate": 0.0,
+    "truncation_rate": 0.0,
+    "refusal_rate": 0.0,
+    "errors": 0,
+    "fails": []
+   }
+  ],
+  "rows": 1728
+ },
+ "cells": [
+  {
+   "scenario": "CC+CA",
+   "pv": 1,
+   "n": 288,
+   "errors": 0,
+   "answered": 288,
+   "refusals": 0,
+   "truncated": 0,
+   "unparsed": 0,
+   "acc_all": 0.993056,
+   "acc_all_denominator": 288,
+   "acc_valid": 0.993056,
+   "acc_valid_denominator": 288,
+   "coverage": 1.0,
+   "coverage_denominator": 288
+  },
+  {
+   "scenario": "CC+CA",
+   "pv": 2,
+   "n": 288,
+   "errors": 0,
+   "answered": 288,
+   "refusals": 0,
+   "truncated": 0,
+   "unparsed": 0,
+   "acc_all": 0.993056,
+   "acc_all_denominator": 288,
+   "acc_valid": 0.993056,
+   "acc_valid_denominator": 288,
+   "coverage": 1.0,
+   "coverage_denominator": 288
+  },
+  {
+   "scenario": "CC+CA",
+   "pv": 3,
+   "n": 288,
+   "errors": 0,
+   "answered": 288,
+   "refusals": 0,
+   "truncated": 0,
+   "unparsed": 0,
+   "acc_all": 0.996528,
+   "acc_all_denominator": 288,
+   "acc_valid": 0.996528,
+   "acc_valid_denominator": 288,
+   "coverage": 1.0,
+   "coverage_denominator": 288
+  },
+  {
+   "scenario": "WC+CA",
+   "pv": 1,
+   "n": 288,
+   "errors": 0,
+   "answered": 288,
+   "refusals": 0,
+   "truncated": 0,
+   "unparsed": 0,
+   "acc_all": 0.850694,
+   "acc_all_denominator": 288,
+   "acc_valid": 0.850694,
+   "acc_valid_denominator": 288,
+   "coverage": 1.0,
+   "coverage_denominator": 288
+  },
+  {
+   "scenario": "WC+CA",
+   "pv": 2,
+   "n": 288,
+   "errors": 0,
+   "answered": 288,
+   "refusals": 0,
+   "truncated": 0,
+   "unparsed": 0,
+   "acc_all": 0.875,
+   "acc_all_denominator": 288,
+   "acc_valid": 0.875,
+   "acc_valid_denominator": 288,
+   "coverage": 1.0,
+   "coverage_denominator": 288
+  },
+  {
+   "scenario": "WC+CA",
+   "pv": 3,
+   "n": 288,
+   "errors": 0,
+   "answered": 288,
+   "refusals": 0,
+   "truncated": 0,
+   "unparsed": 0,
+   "acc_all": 0.847222,
+   "acc_all_denominator": 288,
+   "acc_valid": 0.847222,
+   "acc_valid_denominator": 288,
+   "coverage": 1.0,
+   "coverage_denominator": 288
+  }
+ ],
+ "registration": "at the registration commit 8b1d5cd9c1ae",
+ "full_size_answered": true,
+ "estimate": {
+  "delta_acc_all": 0.13657407407407407,
+  "ci95_acc_all": [
+   0.08449074074074074,
+   0.19328703703703706
+  ],
+  "delta_acc_valid": 0.13657407407407407,
+  "ci95_acc_valid": [
+   0.08449074074074074,
+   0.19328703703703706
+  ],
+  "beside": {
+   "stratified_acc_all": [
+    0.10532407407407407,
+    0.17013888888888887
+   ],
+   "stratified_acc_valid": [
+    0.10532407407407407,
+    0.17013888888888887
+   ],
+   "per_pv_acc_all": {
+    "1": {
+     "delta": 0.1423611111111111,
+     "ci": [
+      0.09027777777777778,
+      0.20138888888888884
+     ]
+    },
+    "2": {
+     "delta": 0.11805555555555555,
+     "ci": [
+      0.06597222222222222,
+      0.17708333333333334
+     ]
+    },
+    "3": {
+     "delta": 0.14930555555555555,
+     "ci": [
+      0.09374999999999999,
+      0.21527777777777776
+     ]
+    }
+   },
+   "per_pv_acc_valid": {
+    "1": {
+     "delta": 0.1423611111111111,
+     "ci": [
+      0.09027777777777778,
+      0.20138888888888884
+     ]
+    },
+    "2": {
+     "delta": 0.11805555555555555,
+     "ci": [
+      0.06597222222222222,
+      0.17708333333333334
+     ]
+    },
+    "3": {
+     "delta": 0.14930555555555555,
+     "ci": [
+      0.09374999999999999,
+      0.21527777777777776
+     ]
+    }
+   }
+  },
+  "pairs_acc_all": 288,
+  "repositories_acc_all": 24,
+  "pairs_acc_valid": 288,
+  "repositories_acc_valid": 24,
+  "bootstrap": {
+   "kind": "one-stage cluster bootstrap over repositories, percentile 95%",
+   "B": 10000,
+   "seed": 20261113
+  },
+  "mde_at_achieved_size": {
+   "mde80_points": {
+    "tau_0_points": 6.7,
+    "tau_5_points": 7.2
+   },
+   "sims": 2000,
+   "boot": 1000,
+   "seed": 20261113,
+   "pairs": 288,
+   "repositories": 24,
+   "assumptions": "protocol \u00a75.3: base acceptance 0.5, item SD 0.15, 3 PVs, no missing outputs"
+  }
+ },
+ "verdict": {
+  "key": "positive",
+  "acc_all_class": "positive",
+  "acc_valid_class": "positive",
+  "words": "direction holds for this contemporary model (acc(CC+CA) > acc(WC+CA))",
+  "note": "",
+  "layer": 3
+ },
+ "statement": "Fable 5.2, registered follow-up with an adjusted answer format (cls-x1): direction holds for this contemporary model (acc(CC+CA) > acc(WC+CA))",
+ "why_no_statement": null,
+ "settings": {
+  "B": 10000,
+  "power_sims": 2000,
+  "power_boot": 1000
+ }
+}

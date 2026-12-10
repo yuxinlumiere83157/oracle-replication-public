@@ -1,0 +1,47 @@
+== v2 Table 1: reported Overall vs unweighted mean of the four cases ==
+DeepSeek V3    MUT+TP          overall= 62.07 mean4= 62.36 diff=-0.29
+DeepSeek V3    Doc+MUT+TP      overall= 63.59 mean4= 63.86 diff=-0.27
+DeepSeek V3    CUT+Doc+MUT+TP  overall= 67.54 mean4= 67.83 diff=-0.29
+GPT-3.5-turbo  MUT+TP          overall= 52.47 mean4= 52.86 diff=-0.39
+GPT-3.5-turbo  Doc+MUT+TP      overall= 53.08 mean4= 53.44 diff=-0.36
+GPT-3.5-turbo  CUT+Doc+MUT+TP  overall= 56.87 mean4= 57.07 diff=-0.20
+GPT-4o-mini    MUT+TP          overall= 59.26 mean4= 59.37 diff=-0.11
+GPT-4o-mini    Doc+MUT+TP      overall= 58.48 mean4= 58.76 diff=-0.28
+GPT-4o-mini    CUT+Doc+MUT+TP  overall= 62.53 mean4= 62.68 diff=-0.15
+Codestral      MUT+TP          overall= 62.33 mean4= 62.47 diff=-0.14
+Codestral      Doc+MUT+TP      overall= 62.84 mean4= 62.97 diff=-0.13
+Codestral      CUT+Doc+MUT+TP  overall= 69.42 mean4= 69.48 diff=-0.06
+
+== v2 Table 4: correct-code-only vs mean(CC+CA, CC+WA) from Table 1 ==
+DeepSeek V3    MUT+TP          reported= 58.72 mean(CC)= 58.59 diff=+0.12 | gen-cls=+2.81 gen-clsCC=+6.16
+DeepSeek V3    Doc+MUT+TP      reported= 59.63 mean(CC)= 59.59 diff=+0.05 | gen-cls=+5.66 gen-clsCC=+9.62
+DeepSeek V3    CUT+Doc+MUT+TP  reported= 68.21 mean(CC)= 68.11 diff=+0.10 | gen-cls=+8.36 gen-clsCC=+7.69
+GPT-3.5-turbo  MUT+TP          reported= 47.69 mean(CC)= 47.83 diff=-0.14 | gen-cls=-3.81 gen-clsCC=+0.97
+GPT-3.5-turbo  Doc+MUT+TP      reported= 48.44 mean(CC)= 48.47 diff=-0.03 | gen-cls=-2.55 gen-clsCC=+2.09
+GPT-3.5-turbo  CUT+Doc+MUT+TP  reported= 53.56 mean(CC)= 53.39 diff=+0.17 | gen-cls=+5.49 gen-clsCC=+8.80
+GPT-4o-mini    MUT+TP          reported= 54.72 mean(CC)= 54.52 diff=+0.20 | gen-cls=+6.01 gen-clsCC=+10.55
+GPT-4o-mini    Doc+MUT+TP      reported= 55.10 mean(CC)= 55.34 diff=-0.23 | gen-cls=+9.69 gen-clsCC=+13.07
+GPT-4o-mini    CUT+Doc+MUT+TP  reported= 63.39 mean(CC)= 63.31 diff=+0.08 | gen-cls=+14.45 gen-clsCC=+13.59
+Codestral      MUT+TP          reported= 53.34 mean(CC)= 53.48 diff=-0.14 | gen-cls=-0.73 gen-clsCC=+8.26
+Codestral      Doc+MUT+TP      reported= 55.34 mean(CC)= 55.48 diff=-0.14 | gen-cls=-0.53 gen-clsCC=+6.97
+Codestral      CUT+Doc+MUT+TP  reported= 64.36 mean(CC)= 64.48 diff=-0.12 | gen-cls=-0.18 gen-clsCC=+4.88
+DeepSeek V3    mean over PV: gen-cls=+5.61 gen-clsCC=+7.82
+GPT-3.5-turbo  mean over PV: gen-cls=-0.29 gen-clsCC=+3.95
+GPT-4o-mini    mean over PV: gen-cls=+10.05 gen-clsCC=+12.40
+Codestral      mean over PV: gen-cls=-0.48 gen-clsCC=+6.70
+
+== RQ2 GPT-3.5 drops: v2 Table 2 vs v1 Table II (text of v2 Sec 4.2 quotes 16.10/9.80/2.70 and 6.20/5.90/+0.60) ==
+MUT+TP          v2: names -5.30 names+vars -15.30 | v1: names -6.20 names+vars -16.10
+Doc+MUT+TP      v2: names -6.00 names+vars -10.00 | v1: names -5.90 names+vars -9.80
+CUT+Doc+MUT+TP  v2: names +0.50 names+vars -2.40 | v1: names +0.60 names+vars -2.70
+
+== v2 Table 6: LLM minus EvoSuite mutation score (abstract/intro claim: up to 2.96%) ==
+GPT-3.5-Turbo ['+2.36', '+0.72', '+2.26']
+GPT-4o-mini ['-1.08', '+0.02', '+0.61']
+Codestral ['+0.97', '+1.13', '+1.11']
+DeepSeek V3 ['+0.34', '+0.12', '+0.82']
+
+== GPT-3.5 RQ1: v2 Table 1 minus v1 Table I ==
+MUT+TP ['-1.59', '-0.74', '+0.77', '+0.44']
+Doc+MUT+TP ['-1.50', '-0.38', '+1.13', '+0.78']
+CUT+Doc+MUT+TP ['-1.08', '+0.17', '+0.63', '+0.52']

@@ -1,0 +1,33 @@
+{"t": "2026-12-02T02:55:18+13:00", "batch_id": "msgbatch_01AWSZTYjDLF4XNCxEL8iYdd", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.146715}
+{"t": "2026-12-02T02:55:20+13:00", "batch_id": "msgbatch_01H5DEgoP8ryp6HpXgXbpYWa", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.293429}
+{"t": "2026-12-02T03:04:39+13:00", "batch_id": "settle-P10-expand-expand-haiku-main-da5492ad-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.073991}
+{"t": "2026-12-02T03:04:58+13:00", "batch_id": "msgbatch_01Xk27xkxZ3oy7GYJyR5E4iT", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.001472}
+{"t": "2026-12-02T03:10:39+13:00", "batch_id": "settle-P10-expand-expand-haiku-repeat-e4418b23-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.000354}
+{"t": "2026-12-02T03:11:00+13:00", "batch_id": "msgbatch_01V3sd2iRm8TVWrQzjPKvfVY", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.189612}
+{"t": "2026-12-02T03:11:03+13:00", "batch_id": "msgbatch_01FLuRWaDBoVHZdyCMe1xb7T", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.379224}
+{"t": "2026-12-02T03:19:08+13:00", "batch_id": "settle-P10-expand-expand-haiku-ext1000-36431093-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.124397}
+{"t": "2026-12-02T03:19:15+13:00", "batch_id": "msgbatch_01Sw3ciaq2NiTjFx9Neu447h", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.016072}
+{"t": "2026-12-02T03:26:49+13:00", "batch_id": "settle-P10-expand-expand-haiku-pv0-04de6b36-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": 0.000844}
+{"t": "2026-12-02T03:26:55+13:00", "batch_id": "msgbatch_011Sf5rEisG7DVBToSAy23Qe", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.02601}
+{"t": "2026-12-02T03:26:57+13:00", "batch_id": "msgbatch_01G2EU3z5n3VdMebPnYBdqkD", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.052021}
+{"t": "2026-12-02T03:33:11+13:00", "batch_id": "settle-P10-expand-expand-haiku-gitbug-838b6487-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.018047}
+{"t": "2026-12-02T03:33:19+13:00", "batch_id": "msgbatch_01WaxUyPrLqhNV8azhGTLaLe", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.7042}
+{"t": "2026-12-02T03:33:21+13:00", "batch_id": "msgbatch_018Ru2DiB2iJzfdoPfDuqJWX", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 1.408401}
+{"t": "2026-12-02T03:39:19+13:00", "batch_id": "settle-P10-expand-expand-opus-main-a9591f38-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.217801}
+{"t": "2026-12-02T03:39:32+13:00", "batch_id": "msgbatch_01TCsMkqbE1mxE2TUanawH9R", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 13.524833}
+{"t": "2026-12-02T03:39:34+13:00", "batch_id": "msgbatch_01AcfbWWuTyCeXLnW2JWui1H", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 6.762417}
+{"t": "2026-12-02T03:46:49+13:00", "batch_id": "settle-P10-expand-expand-opus-main-a9591f38-2", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -4.472018}
+{"t": "2026-12-02T03:47:09+13:00", "batch_id": "msgbatch_012VY21d5pkM5r4TMnN2xUdo", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.125281}
+{"t": "2026-12-02T03:52:50+13:00", "batch_id": "settle-P10-expand-expand-opus-repeat-a54ac76e-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.015271}
+{"t": "2026-12-02T03:52:55+13:00", "batch_id": "msgbatch_01SUNEBVwVoNn4CmRQZRURLg", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.125788}
+{"t": "2026-12-02T03:59:08+13:00", "batch_id": "settle-P10-expand-expand-effort-effort-low-747c0273-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.111305}
+{"t": "2026-12-02T03:59:11+13:00", "batch_id": "msgbatch_0195broREjfBq224epDUrvLy", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.247228}
+{"t": "2026-12-02T04:05:39+13:00", "batch_id": "settle-P10-expand-expand-effort-effort-medium-9c5c13a9-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.22773}
+{"t": "2026-12-02T04:05:44+13:00", "batch_id": "msgbatch_01FcJpomE42yxvWfxcDdFkVc", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.490108}
+{"t": "2026-12-02T04:12:12+13:00", "batch_id": "settle-P10-expand-expand-effort-effort-high-4d4893f0-1", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": -0.466483}
+{"t": "2026-12-02T04:12:17+13:00", "batch_id": "nobatch-P10-noncl-main-87f7ef0ed3ae", "task": "P10-noncl", "workspace": "noncl", "estimated_usd": 2.036321}
+{"t": "2026-12-02T04:14:09+13:00", "batch_id": "settle-P10-noncl-noncl-comparator-main-87f7ef0e-1", "task": "P10-noncl", "workspace": "noncl", "estimated_usd": 0.0, "actual_usd": -0.883155}
+{"t": "2026-12-02T13:21:39+13:00", "batch_id": "settle-P10-noncl-noncl-comparator-main-87f7ef0e-2", "task": "P10-noncl", "workspace": "noncl", "estimated_usd": 0.0, "actual_usd": 0.159548}
+{"t": "2026-12-02T13:21:41+13:00", "batch_id": "nobatch-P10-noncl-repeat-6d4ba8d45e32", "task": "P10-noncl", "workspace": "noncl", "estimated_usd": 0.004861}
+{"t": "2026-12-02T13:21:44+13:00", "batch_id": "settle-P10-noncl-noncl-comparator-repeat-6d4ba8d4-1", "task": "P10-noncl", "workspace": "noncl", "estimated_usd": 0.0, "actual_usd": -0.000931}
+{"t": "2026-12-03T07:05:18+13:00", "batch_id": "correction-20261203-cachewrite-P10-expand", "task": "P10-expand", "workspace": "oracle", "estimated_usd": 0.0, "actual_usd": 3.42213}

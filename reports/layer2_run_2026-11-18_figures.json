@@ -1,0 +1,1787 @@
+{
+ "state": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "mode": "real",
+  "created": "2026-11-18T05:41:43+13:00",
+  "cap_usd": 45.0,
+  "n_requests": 265572,
+  "queue_limit": 10000000,
+  "queue_limit_changes": [
+   {
+    "at": "2026-11-18T13:11:36+13:00",
+    "old": 20000000,
+    "new": 10000000
+   }
+  ],
+  "sample": {
+   "kind": "prepared sample",
+   "prep": "<workspace>/oracle-replication/runs/2026-11-17/LAYER2-RUN-PREP/prep",
+   "manifest_sha256": "4b1201c1f7eb91bc90d2baa803b9552cb8dd845545b8b685d6608329fbc19d8c",
+   "items_sha256": "7e81013e9634d5584ea0a2b2bbe308a5d6536e7c918636082712c6e61897b8ae",
+   "counts_sha256": "718fa7a517f7aa4ddab5e785f7deeb723d77dbdb43a8168c53ab2010594a135e"
+  },
+  "basis": {
+   "framing": 7,
+   "out_bound": 2,
+   "measured": true,
+   "framing_mean": 7.0,
+   "completion_p95": 1.0,
+   "completion_max": 1,
+   "input_ratio": {
+    "1": 0.98683872497678,
+    "2": 0.9901100369759879,
+    "3": 0.99918260043521
+   }
+  },
+  "stop": {
+   "code": 0,
+   "reason": "every request of the plan has a result",
+   "at": "2026-11-19T07:03:29+13:00"
+  },
+  "hold": null,
+  "acks": [
+   {
+    "check": "batch-failed",
+    "note": "wave 2 refused by the provider for the enqueued-token limit; none of its requests ran; send them again",
+    "at": "2026-11-18T13:11:35+13:00"
+   }
+  ],
+  "not_run_time": false,
+  "resubmit_key_present": false,
+  "notices": null,
+  "waves": 42,
+  "wave_status": {
+   "settled": 42
+  },
+  "wave_kinds": {
+   "canary": 1,
+   "core": 34,
+   "tail": 7
+  },
+  "sum_wave_n": 283474,
+  "sum_file_n": 283474,
+  "files": 43,
+  "file_batch_status": {
+   "completed": 42,
+   "failed": 1
+  },
+  "waves_with_resubmit_of": [],
+  "waves_with_note": [],
+  "sum_measured_usd": 27.377461,
+  "sum_file_est_usd": 36.462238,
+  "truncated_by_wave": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_planned_input_waves_0_2": 17999956.0,
+  "max_planned_input_waves_3_on": 8999968.0
+ },
+ "waves": [
+  {
+   "wave": 0,
+   "kind": "canary",
+   "steps": [
+    "canary"
+   ],
+   "n": 666,
+   "status": "settled",
+   "out_bound": 32,
+   "planned_input": 932723.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    null
+   ],
+   "est_usd": 0.096579,
+   "measured_usd": 0.070004,
+   "checks": {
+    "C1": true,
+    "C2": true,
+    "C6": true,
+    "C7": true,
+    "C3": true,
+    "C4": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 1,
+   "kind": "core",
+   "steps": [
+    "primary-pv12"
+   ],
+   "n": 72168,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 17999956.0,
+   "files": 2,
+   "batch_status": [
+    "completed",
+    "completed"
+   ],
+   "held_at_bound": [
+    false,
+    false
+   ],
+   "released": [
+    null,
+    null
+   ],
+   "zero_unrun": [
+    null,
+    null
+   ],
+   "est_usd": 1.762745,
+   "measured_usd": 1.371647,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 2,
+   "kind": "core",
+   "steps": [
+    "primary-pv12",
+    "primary-pv3"
+   ],
+   "n": 17902,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 17999218.0,
+   "files": 1,
+   "batch_status": [
+    "failed"
+   ],
+   "held_at_bound": [
+    true
+   ],
+   "released": [
+    true
+   ],
+   "zero_unrun": [
+    null
+   ],
+   "est_usd": 1.721306,
+   "measured_usd": 0,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 3,
+   "kind": "core",
+   "steps": [
+    "primary-pv12",
+    "primary-pv3"
+   ],
+   "n": 15429,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998924.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.865524,
+   "measured_usd": 0.679548,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 4,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2472,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998561.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855616,
+   "measured_usd": 0.675634,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 5,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2520,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998959.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855685,
+   "measured_usd": 0.675678,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 6,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2482,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8987918.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.854603,
+   "measured_usd": 0.674838,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 7,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2447,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999024.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855646,
+   "measured_usd": 0.675661,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 8,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2504,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999101.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855693,
+   "measured_usd": 0.675684,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 9,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2484,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8991760.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.854985,
+   "measured_usd": 0.675127,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 10,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2396,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999948.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.85568,
+   "measured_usd": 0.675715,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 11,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2372,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998689.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855548,
+   "measured_usd": 0.675614,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 12,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2378,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8995946.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855298,
+   "measured_usd": 0.675409,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 13,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2403,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999658.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855672,
+   "measured_usd": 0.675695,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 14,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2399,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8995489.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855272,
+   "measured_usd": 0.675381,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 15,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2354,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998695.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855532,
+   "measured_usd": 0.675608,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 16,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2337,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999765.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855629,
+   "measured_usd": 0.675683,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 17,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2324,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999224.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855565,
+   "measured_usd": 0.675639,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 18,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2276,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8994663.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855105,
+   "measured_usd": 0.675283,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 19,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2253,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999079.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855505,
+   "measured_usd": 0.675607,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 20,
+   "kind": "core",
+   "steps": [
+    "primary-pv3"
+   ],
+   "n": 2265,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8997938.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855399,
+   "measured_usd": 0.675525,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 21,
+   "kind": "core",
+   "steps": [
+    "primary-pv3",
+    "agreement-ccwa"
+   ],
+   "n": 5320,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998113.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.857728,
+   "measured_usd": 0.676454,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 22,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6930,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998886.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.859025,
+   "measured_usd": 0.676995,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 23,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6821,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999968.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.859051,
+   "measured_usd": 0.677044,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 24,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6621,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999824.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.858894,
+   "measured_usd": 0.676973,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 25,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6481,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998550.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.858662,
+   "measured_usd": 0.676837,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 26,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6582,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8997925.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.858684,
+   "measured_usd": 0.676819,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 27,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6336,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999924.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.858671,
+   "measured_usd": 0.676895,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 28,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6594,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999390.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.858832,
+   "measured_usd": 0.676936,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 29,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6261,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8998520.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.858487,
+   "measured_usd": 0.676767,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 30,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa"
+   ],
+   "n": 6534,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999607.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.858808,
+   "measured_usd": 0.676931,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 31,
+   "kind": "core",
+   "steps": [
+    "agreement-ccwa",
+    "rq2"
+   ],
+   "n": 4056,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999747.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.856928,
+   "measured_usd": 0.676198,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 32,
+   "kind": "core",
+   "steps": [
+    "rq2"
+   ],
+   "n": 3798,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8993792.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.856168,
+   "measured_usd": 0.675674,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 33,
+   "kind": "core",
+   "steps": [
+    "rq2",
+    "wcwa-pv12"
+   ],
+   "n": 24634,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999905.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.872577,
+   "measured_usd": 0.6824,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 34,
+   "kind": "core",
+   "steps": [
+    "wcwa-pv12"
+   ],
+   "n": 18775,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 4216027.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.414239,
+   "measured_usd": 0.321852,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 35,
+   "kind": "tail",
+   "steps": [
+    "tail"
+   ],
+   "n": 3160,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999906.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.856273,
+   "measured_usd": 0.675944,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 36,
+   "kind": "tail",
+   "steps": [
+    "tail"
+   ],
+   "n": 3110,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8999587.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.856209,
+   "measured_usd": 0.675904,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 37,
+   "kind": "tail",
+   "steps": [
+    "tail"
+   ],
+   "n": 3082,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8997131.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855956,
+   "measured_usd": 0.675712,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 38,
+   "kind": "tail",
+   "steps": [
+    "tail"
+   ],
+   "n": 3063,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8996605.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855881,
+   "measured_usd": 0.675668,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 39,
+   "kind": "tail",
+   "steps": [
+    "tail"
+   ],
+   "n": 2980,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8997599.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.855901,
+   "measured_usd": 0.675716,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 40,
+   "kind": "tail",
+   "steps": [
+    "tail"
+   ],
+   "n": 2969,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 8996864.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.85584,
+   "measured_usd": 0.675659,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  },
+  {
+   "wave": 41,
+   "kind": "tail",
+   "steps": [
+    "tail"
+   ],
+   "n": 2536,
+   "status": "settled",
+   "out_bound": 2,
+   "planned_input": 7897857.0,
+   "files": 1,
+   "batch_status": [
+    "completed"
+   ],
+   "held_at_bound": [
+    false
+   ],
+   "released": [
+    null
+   ],
+   "zero_unrun": [
+    false
+   ],
+   "est_usd": 0.751235,
+   "measured_usd": 0.593103,
+   "checks": {
+    "C1": true,
+    "C6": true,
+    "C7": true
+   },
+   "truncated": 0
+  }
+ ],
+ "ids": {
+  "files": 42,
+  "sha256_equal_state_all": true,
+  "line_count_equal_wave_n_all": true,
+  "total_ids": 283474,
+  "distinct_ids": 265572,
+  "distinct_base_ids": 265572,
+  "ids_with_r2_suffix": 0,
+  "base_id_multiplicity": {
+   "1": 247670,
+   "2": 17902
+  },
+  "wave2_ids": 17902,
+  "wave2_distinct": 17902,
+  "ids_sent_twice": 17902,
+  "ids_sent_twice_equal_wave2_set": true,
+  "wave2_ids_sent_again_by_wave": {
+   "3": 15429,
+   "4": 2472,
+   "5": 1
+  },
+  "wave2_resent_same_order": true,
+  "excess_total_minus_plan": 17902
+ },
+ "results": {
+  "rows": 265572,
+  "distinct_custom_ids": 265572,
+  "duplicate_custom_ids": 0,
+  "rows_with_r2_suffix": 0,
+  "distinct_base_ids": 265572,
+  "base_ids_equal_all_wave_base_ids": true,
+  "rows_by_wave": {
+   "0": 666,
+   "1": 72168,
+   "3": 15429,
+   "4": 2472,
+   "5": 2520,
+   "6": 2482,
+   "7": 2447,
+   "8": 2504,
+   "9": 2484,
+   "10": 2396,
+   "11": 2372,
+   "12": 2378,
+   "13": 2403,
+   "14": 2399,
+   "15": 2354,
+   "16": 2337,
+   "17": 2324,
+   "18": 2276,
+   "19": 2253,
+   "20": 2265,
+   "21": 5320,
+   "22": 6930,
+   "23": 6821,
+   "24": 6621,
+   "25": 6481,
+   "26": 6582,
+   "27": 6336,
+   "28": 6594,
+   "29": 6261,
+   "30": 6534,
+   "31": 4056,
+   "32": 3798,
+   "33": 24634,
+   "34": 18775,
+   "35": 3160,
+   "36": 3110,
+   "37": 3082,
+   "38": 3063,
+   "39": 2980,
+   "40": 2969,
+   "41": 2536
+  },
+  "rows_wave2": 0,
+  "rows_equal_wave_n_except_wave2": true,
+  "outcome": {
+   "decode": 265572
+  },
+  "finish_reason": {
+   "stop": 265572
+  },
+  "status_code": {
+   "200": 265572
+  },
+  "served_model": {
+   "gpt-4o-mini-2024-07-18": 265572
+  },
+  "finish_reason_length": 0,
+  "completion_tokens_over_32": 0,
+  "completion_tokens_max": 6,
+  "completion_tokens_hist": {
+   "1": 265383,
+   "2": 186,
+   "5": 1,
+   "6": 2
+  },
+  "reasoning_tokens_nonzero": 0,
+  "prompt_tokens_sum": 363969749,
+  "completion_tokens_sum": 265772,
+  "prompt_tokens_missing": 0,
+  "completion_tokens_missing": 0,
+  "cost_at_public_batch_price_usd": 27.377463
+ },
+ "batches": {
+  "ended_records": 43,
+  "status": {
+   "completed": 42,
+   "failed": 1
+  },
+  "completed_sum": 265572,
+  "failed_sum": 0,
+  "total_sum": 265572,
+  "error_files": 0,
+  "output_files": 42,
+  "outputs_dir_output_files": 42,
+  "outputs_dir_error_files": 0,
+  "endpoints": {
+   "/v1/chat/completions": 43
+  },
+  "windows": {
+   "null": 43
+  },
+  "metadata_wave_equal_all": true,
+  "metadata_input_sha256_equal_all": true,
+  "not_completed": [
+   {
+    "wave": 2,
+    "status": "failed",
+    "request_counts": {
+     "total": 0,
+     "completed": 0,
+     "failed": 0
+    },
+    "output_file": false,
+    "error_file": false,
+    "error_codes": [
+     "token_limit_exceeded"
+    ],
+    "endpoint": "/v1/chat/completions",
+    "completion_window": null,
+    "metadata_wave": "2",
+    "metadata_input_sha256_equal": true
+   }
+  ],
+  "counts_equal_file_n_completed": true
+ },
+ "run_logs": {
+  "batch_ids_rows": 43,
+  "batch_ids_requests_sum": 283474,
+  "batch_ids_how": {
+   "created": 43
+  },
+  "events": {
+   "recorded": 43,
+   "ended-fetched": 43
+  },
+  "record_exit": {
+   "0": 43
+  },
+  "settlements_rows": 44,
+  "settlements_kinds": {
+   "completed held=False zero_unrun=None released=None": 3,
+   "failed held=True zero_unrun=None released=None": 1,
+   "failed held=False zero_unrun=None released=True": 1,
+   "completed held=False zero_unrun=False released=None": 39
+  },
+  "settlements_record_exit": {
+   "0": 44
+  },
+  "settlements_bound_sum": 36.462238,
+  "settlements_measured_sum": 27.377461,
+  "settlements_actual_sum": -9.084777,
+  "settlements_actual_sum_excl_release": -7.363514,
+  "settlements_release_rows": [
+   {
+    "t": "2026-11-18T13:11:36+13:00",
+    "bound_usd": 1.721263,
+    "actual_usd": -1.721263
+   }
+  ],
+  "settlements_wave2_hold_row": [
+   {
+    "t": "2026-11-18T11:43:24+13:00",
+    "bound_usd": 1.721263,
+    "actual_usd": 0.0,
+    "held_at_bound": true
+   }
+  ],
+  "lock_released_file": {
+   "pid": 85305,
+   "host": "M1.local",
+   "started": "2026-11-18T00:12:16+00:00"
+  },
+  "lock_file_present": false,
+  "owner_stop_file_present": true
+ },
+ "checks": {
+  "files": 42,
+  "check_names": {
+   "C1": 42,
+   "C2": 1,
+   "C6": 42,
+   "C7": 42,
+   "C3": 1,
+   "C4": 1
+  },
+  "failed": [],
+  "truncated_by_wave": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 0,
+   "11": 0,
+   "12": 0,
+   "13": 0,
+   "14": 0,
+   "15": 0,
+   "16": 0,
+   "17": 0,
+   "18": 0,
+   "19": 0,
+   "20": 0,
+   "21": 0,
+   "22": 0,
+   "23": 0,
+   "24": 0,
+   "25": 0,
+   "26": 0,
+   "27": 0,
+   "28": 0,
+   "29": 0,
+   "30": 0,
+   "31": 0,
+   "32": 0,
+   "33": 0,
+   "34": 0,
+   "35": 0,
+   "36": 0,
+   "37": 0,
+   "38": 0,
+   "39": 0,
+   "40": 0,
+   "41": 0
+  },
+  "truncated_total": 0,
+  "rows_checked_total": 265572,
+  "rows_checked_wave2": 0,
+  "wave0_checks": {
+   "C1": {
+    "ok": true,
+    "detail": "served ['gpt-4o-mini-2024-07-18']"
+   },
+   "C2": {
+    "ok": true,
+    "detail": "0 of 666 errored"
+   },
+   "C6": {
+    "ok": true,
+    "detail": "0 responses above 32 completion tokens"
+   },
+   "C7": {
+    "ok": true,
+    "detail": "0 responses with reasoning tokens"
+   },
+   "C3": {
+    "ok": true,
+    "detail": "PV over 5%: none; cells with >= 3 truncated: none"
+   },
+   "C4": {
+    "ok": true,
+    "detail": "measured / planned input per PV PV1 0.987, PV2 0.990, PV3 0.999"
+   }
+  },
+  "budget_check_exit": {
+   "0": 42
+  },
+  "budget_check_approved": 42
+ },
+ "ledger": {
+  "rows": 87,
+  "task_workspace": {
+   "LAYER2-RUN/layer2": 87
+  },
+  "bound_rows": 43,
+  "settlement_rows": 43,
+  "release_rows": 1,
+  "estimated_usd_sum": 36.462238,
+  "bound_estimated_usd_sum": 36.462238,
+  "settlement_actual_usd_sum": -7.363514,
+  "release_actual_usd_sum": -1.721263,
+  "adjustments_actual_usd_sum": -9.084777,
+  "net_usd": 27.377461,
+  "cap_usd": 45.0,
+  "bound_batches_equal_state_batches": true,
+  "every_bound_row_settled": true,
+  "duplicate_ids": 0,
+  "settlements_file_matches_ledger": true,
+  "bound_rows_match_settlement_bounds": true,
+  "first_t": "2026-11-18T05:41:50+13:00",
+  "last_t": "2026-11-19T07:03:28+13:00",
+  "net_left_of_cap_usd": 17.622539
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "analysis": "U1: protocol \u00a73.4 paid-tier unpaired run, Haiku 5.5, cls-v2 (DD-126, D28)",
+ "caption": "descriptive (\u00a73.4), no statement",
+ "registered_code": {
+  "scripts/layer2_analyse.py": "8874da5",
+  "oracle_cls/layer2.py": "4537a4c"
+ },
+ "decoder_sha8": "1627c8e5",
+ "set_complete": true,
+ "subruns_final": 31,
+ "subruns": 31,
+ "validity": {
+  "CC+CA PV1": {
+   "answered": 20921,
+   "truncated": 98,
+   "unparsed": 106
+  },
+  "WC+CA PV1": {
+   "answered": 21785,
+   "truncated": 88,
+   "unparsed": 109
+  },
+  "CC+CA PV2": {
+   "answered": 21010,
+   "truncated": 71,
+   "unparsed": 44
+  },
+  "WC+CA PV2": {
+   "answered": 21886,
+   "truncated": 47,
+   "unparsed": 49
+  },
+  "CC+CA PV3": {
+   "answered": 20973,
+   "truncated": 132,
+   "unparsed": 20
+  },
+  "WC+CA PV3": {
+   "answered": 21915,
+   "truncated": 46,
+   "unparsed": 21
+  }
+ },
+ "denominators": {
+  "CC+CA PV1": {
+   "n_total": 21125,
+   "n_nonerror": 21125,
+   "n_answered": 20921
+  },
+  "CC+CA PV2": {
+   "n_total": 21125,
+   "n_nonerror": 21125,
+   "n_answered": 21010
+  },
+  "CC+CA PV3": {
+   "n_total": 21125,
+   "n_nonerror": 21125,
+   "n_answered": 20973
+  },
+  "WC+CA PV1": {
+   "n_total": 21982,
+   "n_nonerror": 21982,
+   "n_answered": 21785
+  },
+  "WC+CA PV2": {
+   "n_total": 21982,
+   "n_nonerror": 21982,
+   "n_answered": 21886
+  },
+  "WC+CA PV3": {
+   "n_total": 21982,
+   "n_nonerror": 21982,
+   "n_answered": 21915
+  }
+ },
+ "decode_gate": {
+  "passed": true,
+  "pending_unique_answers": 0,
+  "failed_cells": 0
+ },
+ "gate_outcome": "(a) passed",
+ "h2_passed": true,
+ "cells": {
+  "CC+CA PV1": {
+   "acc_all": 54.88707908318461,
+   "acc_valid": 55.43485252324184,
+   "ci": [
+    49.25408434691422,
+    60.812659179867225
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "WC+CA PV1": {
+   "acc_all": 42.271684614449406,
+   "acc_valid": 42.6744270184074,
+   "ci": [
+    35.6168375185355,
+    48.93332992570439
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "CC+CA PV2": {
+   "acc_all": 57.83506436725011,
+   "acc_valid": 58.15332126704642,
+   "ci": [
+    52.56232683083076,
+    63.07697570074183
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "WC+CA PV2": {
+   "acc_all": 45.25676257216193,
+   "acc_valid": 45.48461689751771,
+   "ci": [
+    38.622715555940516,
+    51.650410236217716
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "CC+CA PV3": {
+   "acc_all": 74.23032441878462,
+   "acc_valid": 74.694419321993,
+   "ci": [
+    70.0843654363676,
+    78.34586135386823
+   ],
+   "complete": true,
+   "n_repos": 24
+  },
+  "WC+CA PV3": {
+   "acc_all": 54.6779838388302,
+   "acc_valid": 54.84006505808633,
+   "ci": [
+    49.072697181182924,
+    60.140818283091534
+   ],
+   "complete": true,
+   "n_repos": 24
+  }
+ },
+ "delta_by_pv": {
+  "PV1": {
+   "delta": 12.615394468735202,
+   "ci": [
+    8.247447718003363,
+    17.044088372503232
+   ],
+   "ci_valid": [
+    8.338504542874189,
+    17.21261819654225
+   ],
+   "complete": true,
+   "delta_valid": 12.760425504834433
+  },
+  "PV2": {
+   "delta": 12.578301795088176,
+   "ci": [
+    8.204067367611266,
+    16.843937183048023
+   ],
+   "ci_valid": [
+    8.273495343372922,
+    16.953843529030994
+   ],
+   "complete": true,
+   "delta_valid": 12.668704369528708
+  },
+  "PV3": {
+   "delta": 19.55234057995442,
+   "ci": [
+    13.250047022285125,
+    26.265782948972515
+   ],
+   "ci_valid": [
+    13.611814016827578,
+    26.5424188406022
+   ],
+   "complete": true,
+   "delta_valid": 19.85435426390666
+  }
+ },
+ "primary": {
+  "delta": 14.915345614592601,
+  "ci": [
+   10.597921911898744,
+   19.061157763627023
+  ],
+  "ci_valid": [
+   10.73615940612782,
+   19.26115576919809
+  ],
+  "delta_valid": 15.094494712756601
+ },
+ "comparator": {
+  "delta": 13.91548646937189,
+  "delta_fraction": 0.1391548646937189,
+  "source": "driver recomputation",
+  "n_pairs_design": 1000,
+  "n_pairs": 1000,
+  "runs": [
+   "runs/2026-12-02/paid/expand-haiku/main/run",
+   "runs/2026-12-02/paid/expand-haiku/ext1000/run"
+  ],
+  "decoder_sha8": "1627c8e5",
+  "rule": "protocol \u00a73.1, oracle_cls.stats.pair_scores + estimate, acc_all, PV1-PV3, stages main + ext1000"
+ },
+ "difference": {
+  "value": 0.9998591452207108,
+  "interval": null,
+  "caption": "exploratory: comparator pooled by driver code of 2026-12-02 (DD-126, later selection code)",
+  "exploratory": true,
+  "rule": "U1 primary \u0394 (acc_all) minus the comparator's paired \u0394 (acc_all); one descriptive subtraction, no interval (D28)"
+ }
+}

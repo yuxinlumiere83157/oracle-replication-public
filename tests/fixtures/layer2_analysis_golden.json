@@ -1,0 +1,5034 @@
+{
+ "cases": {
+  "cell_incomplete": {
+   "analysis": {
+    "agreement_counts": {
+     "agrees": 1,
+     "differs": 8,
+     "of": 12,
+     "partial_or_missing": 1,
+     "undetermined": 2
+    },
+    "cells": {
+     "CC+CA PV1": {
+      "acc_all": 75.1937984496124,
+      "acc_valid": 80.83333333333333,
+      "agreement": "differs",
+      "ci": [
+       72.48062015503875,
+       77.90697674418604
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 51.15
+     },
+     "CC+CA PV2": {
+      "acc_all": 76.35658914728683,
+      "acc_valid": 82.08333333333333,
+      "agreement": "differs",
+      "ci": [
+       74.03100775193798,
+       78.68217054263566
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 54.46
+     },
+     "CC+CA PV3": {
+      "acc_all": 77.13178294573643,
+      "acc_valid": 82.91666666666666,
+      "agreement": "differs",
+      "ci": [
+       74.8062015503876,
+       79.45736434108527
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 60.33
+     },
+     "CC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "agreement": "agrees",
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 57.9
+     },
+     "CC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "agreement": "partial",
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": false,
+      "n_repos": 6,
+      "paper": 56.21
+     },
+     "CC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "agreement": "differs",
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 66.3
+     },
+     "WC+CA PV1": {
+      "acc_all": 37.98449612403101,
+      "acc_valid": 40.833333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.27131782945737,
+       40.69767441860465
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 44.95
+     },
+     "WC+CA PV2": {
+      "acc_all": 39.14728682170543,
+      "acc_valid": 42.083333333333336,
+      "agreement": "differs",
+      "ci": [
+       36.82170542635659,
+       41.47286821705427
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 47.36
+     },
+     "WC+CA PV3": {
+      "acc_all": 39.922480620155035,
+      "acc_valid": 42.91666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       37.5968992248062,
+       42.248062015503876
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 46.58
+     },
+     "WC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 83.49
+     },
+     "WC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.01
+     },
+     "WC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.52
+     }
+    },
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": true,
+     "pending_unique_answers": 0
+    },
+    "delta_by_pv": {
+     "PV1": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 6.2
+     },
+     "PV2": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 7.1
+     },
+     "PV3": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 13.75
+     }
+    },
+    "h2_passed": true,
+    "overall": {
+     "PV1": {
+      "paper": 59.26,
+      "pooled": 56.58914728682171,
+      "simple_mean_of_cells": 56.58914728682171
+     },
+     "PV3": {
+      "paper": 62.53,
+      "pooled": 58.52713178294574,
+      "simple_mean_of_cells": 58.52713178294573
+     }
+    },
+    "primary": {
+     "ci": [
+      37.20930232558139,
+      37.2093023255814
+     ],
+     "ci_valid": [
+      40.0,
+      40.0
+     ],
+     "delta": 37.2093023255814,
+     "key": "positive",
+     "note": "",
+     "statement": "replicated (direction; snapshot by inference)"
+    },
+    "rq2": {
+     "RQ2-names PV1": {
+      "acc": 61.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       50.0,
+       73.33333333333333
+      ],
+      "paper": 53.4
+     },
+     "RQ2-names PV2": {
+      "acc": 63.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       51.66666666666667,
+       75.0
+      ],
+      "paper": 56.0
+     },
+     "RQ2-names PV3": {
+      "acc": 66.66666666666666,
+      "agreement": "undetermined",
+      "ci": [
+       55.00000000000001,
+       78.33333333333333
+      ],
+      "paper": 58.2
+     },
+     "RQ2-names+vars PV1": {
+      "acc": 46.666666666666664,
+      "agreement": "undetermined",
+      "ci": [
+       33.33333333333333,
+       58.333333333333336
+      ],
+      "paper": 42.6
+     },
+     "RQ2-names+vars PV2": {
+      "acc": 48.333333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.0,
+       60.0
+      ],
+      "paper": 44.7
+     },
+     "RQ2-names+vars PV3": {
+      "acc": 51.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       38.333333333333336,
+       65.0
+      ],
+      "paper": 47.1
+     },
+     "RQ2-original PV1": {
+      "acc": 71.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       60.0,
+       83.33333333333334
+      ],
+      "paper": 55.2
+     },
+     "RQ2-original PV2": {
+      "acc": 73.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       61.66666666666667,
+       83.33333333333334
+      ],
+      "paper": 59.5
+     },
+     "RQ2-original PV3": {
+      "acc": 76.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       66.66666666666666,
+       86.66666666666667
+      ],
+      "paper": 62.5
+     }
+    },
+    "rq2_agreement_counts": {
+     "agrees": 0,
+     "differs": 0,
+     "undetermined": 12
+    },
+    "rq2_drop": {
+     "PV1": {
+      "agreement": "undetermined",
+      "ci": [
+       6.6666666666666705,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 12.6
+     },
+     "PV2": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333325,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 24.999999999999993,
+      "paper": 14.8
+     },
+     "PV3": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333337,
+       41.666666666666664
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 15.4
+     }
+    },
+    "step_status": {
+     "CC+WA PV2": "incomplete: 9 of 100 without a result",
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): passed ({'passed': True, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- Finding 1 (primary \u0394, mean of PV1-PV3): 37.21 points, CI [37.21, 37.21]; statement: **replicated (direction; snapshot by inference)** ",
+    "- \u0394 PV1: 37.21 (CI [37.21, 37.21]), paper 6.2: differs",
+    "- \u0394 PV2: 37.21 (CI [37.21, 37.21]), paper 7.1: differs",
+    "- \u0394 PV3: 37.21 (CI [37.21, 37.21]), paper 13.75: differs",
+    "- CC+CA PV1: acc_all 75.19 (CI [72.48, 77.91]), acc_valid 80.83, paper 51.15: differs",
+    "- WC+CA PV1: acc_all 37.98 (CI [35.27, 40.70]), acc_valid 40.83, paper 44.95: undetermined",
+    "- CC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 57.9: agrees",
+    "- WC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 83.49 (not a criterion)",
+    "- CC+CA PV2: acc_all 76.36 (CI [74.03, 78.68]), acc_valid 82.08, paper 54.46: differs",
+    "- WC+CA PV2: acc_all 39.15 (CI [36.82, 41.47]), acc_valid 42.08, paper 47.36: differs",
+    "- CC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 56.21: partial",
+    "- WC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 77.01 (not a criterion)",
+    "- CC+CA PV3: acc_all 77.13 (CI [74.81, 79.46]), acc_valid 82.92, paper 60.33: differs",
+    "- WC+CA PV3: acc_all 39.92 (CI [37.60, 42.25]), acc_valid 42.92, paper 46.58: undetermined",
+    "- CC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 66.3: differs",
+    "- WC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 77.52 (not a criterion)",
+    "- agreement counts (of 12): {'agrees': 1, 'differs': 8, 'undetermined': 2, 'of': 12, 'partial_or_missing': 1}",
+    "- overall (not a criterion): {'PV1': {'pooled': 56.58914728682171, 'paper': 59.26, 'simple_mean_of_cells': 56.58914728682171}, 'PV3': {'pooled': 58.52713178294574, 'paper': 62.53, 'simple_mean_of_cells': 58.52713178294573}}",
+    "- RQ2 (secondary, descriptive; extends protocol \u00a73.3 bands to Table 2): {'agrees': 0, 'differs': 0, 'undetermined': 12}; drops {'PV1': {'drop': 25.0, 'ci': (6.6666666666666705, 41.66666666666667), 'paper': 12.6, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV2': {'drop': 24.999999999999993, 'ci': (8.333333333333325, 41.66666666666667), 'paper': 14.8, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV3': {'drop': 25.0, 'ci': (8.333333333333337, 41.666666666666664), 'paper': 15.4, 'cls': 'drop present', 'agreement': 'undetermined'}}"
+   ]
+  },
+  "empty": {
+   "analysis": {
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": false,
+     "pending_unique_answers": 0
+    },
+    "h2_passed": false,
+    "note": "decode gate H2 not passed: no accuracy, \u0394, interval or statement is computed (protocol \u00a79)",
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {}
+   },
+   "render": [
+    "- decode gate H2 (d2): NOT passed ({'passed': False, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- decode gate H2 not passed: no accuracy, \u0394, interval or statement is computed (protocol \u00a79)"
+   ]
+  },
+  "gate_pending": {
+   "analysis": {
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": false,
+     "pending_unique_answers": 1
+    },
+    "h2_passed": false,
+    "note": "decode gate H2 not passed: no accuracy, \u0394, interval or statement is computed (protocol \u00a79)",
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "CC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "CC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "CC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "CC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "CC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "WC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "WC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "WC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "WC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     },
+     "WC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 12
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): NOT passed ({'passed': False, 'pending_unique_answers': 1, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 12, 'error': 6}",
+    "- decode gate H2 not passed: no accuracy, \u0394, interval or statement is computed (protocol \u00a79)"
+   ]
+  },
+  "gate_truncation": {
+   "analysis": {
+    "decode_gate": {
+     "failed_cells": 12,
+     "passed": false,
+     "pending_unique_answers": 0
+    },
+    "h2_passed": false,
+    "note": "decode gate H2 not passed: no accuracy, \u0394, interval or statement is computed (protocol \u00a79)",
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 60,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): NOT passed ({'passed': False, 'pending_unique_answers': 0, 'failed_cells': 12})",
+    "- validity CC+CA PV1: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 60, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- decode gate H2 not passed: no accuracy, \u0394, interval or statement is computed (protocol \u00a79)"
+   ]
+  },
+  "missing_output": {
+   "analysis": {
+    "agreement_counts": {
+     "agrees": 4,
+     "differs": 7,
+     "of": 12,
+     "partial_or_missing": 0,
+     "undetermined": 1
+    },
+    "cells": {
+     "CC+CA PV1": {
+      "acc_all": 37.98449612403101,
+      "acc_valid": 81.66666666666667,
+      "agreement": "differs",
+      "ci": [
+       35.27131782945737,
+       40.69767441860465
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 51.15
+     },
+     "CC+CA PV2": {
+      "acc_all": 39.14728682170543,
+      "acc_valid": 84.16666666666667,
+      "agreement": "differs",
+      "ci": [
+       36.82170542635659,
+       41.47286821705427
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 54.46
+     },
+     "CC+CA PV3": {
+      "acc_all": 39.922480620155035,
+      "acc_valid": 85.83333333333334,
+      "agreement": "differs",
+      "ci": [
+       37.5968992248062,
+       42.248062015503876
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 60.33
+     },
+     "CC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "agreement": "agrees",
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 57.9
+     },
+     "CC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "agreement": "agrees",
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 56.21
+     },
+     "CC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "agreement": "differs",
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 66.3
+     },
+     "WC+CA PV1": {
+      "acc_all": 47.286821705426355,
+      "acc_valid": 50.83333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       44.57364341085271,
+       50.0
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 44.95
+     },
+     "WC+CA PV2": {
+      "acc_all": 48.44961240310077,
+      "acc_valid": 52.083333333333336,
+      "agreement": "agrees",
+      "ci": [
+       46.12403100775194,
+       50.775193798449614
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 47.36
+     },
+     "WC+CA PV3": {
+      "acc_all": 49.224806201550386,
+      "acc_valid": 52.916666666666664,
+      "agreement": "agrees",
+      "ci": [
+       46.899224806201545,
+       51.55038759689923
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 46.58
+     },
+     "WC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 83.49
+     },
+     "WC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.01
+     },
+     "WC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.52
+     }
+    },
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": true,
+     "pending_unique_answers": 0
+    },
+    "delta_by_pv": {
+     "PV1": {
+      "agreement": "differs",
+      "ci": [
+       -9.30232558139535,
+       -9.30232558139535
+      ],
+      "ci_valid": [
+       27.91666666666666,
+       33.75
+      ],
+      "cls": "missing",
+      "complete": true,
+      "delta": -9.30232558139535,
+      "paper": 6.2
+     },
+     "PV2": {
+      "agreement": "differs",
+      "ci": [
+       -9.30232558139535,
+       -9.302325581395348
+      ],
+      "ci_valid": [
+       29.583333333333332,
+       34.583333333333336
+      ],
+      "cls": "missing",
+      "complete": true,
+      "delta": -9.302325581395348,
+      "paper": 7.1
+     },
+     "PV3": {
+      "agreement": "differs",
+      "ci": [
+       -9.30232558139535,
+       -9.302325581395348
+      ],
+      "ci_valid": [
+       30.416666666666664,
+       35.41666666666667
+      ],
+      "cls": "missing",
+      "complete": true,
+      "delta": -9.302325581395348,
+      "paper": 13.75
+     }
+    },
+    "h2_passed": true,
+    "overall": {
+     "PV1": {
+      "paper": 59.26,
+      "pooled": 49.6124031007752,
+      "simple_mean_of_cells": 49.6124031007752
+     },
+     "PV2": {
+      "paper": 58.48,
+      "pooled": 50.775193798449614,
+      "simple_mean_of_cells": 50.775193798449614
+     },
+     "PV3": {
+      "paper": 62.53,
+      "pooled": 51.55038759689923,
+      "simple_mean_of_cells": 51.55038759689922
+     }
+    },
+    "primary": {
+     "ci": [
+      -9.30232558139535,
+      -9.302325581395348
+     ],
+     "ci_valid": [
+      29.302083333333336,
+      34.58333333333333
+     ],
+     "delta": -9.30232558139535,
+     "key": "missing",
+     "note": "",
+     "statement": "inconclusive (missing-output sensitive; snapshot by inference)"
+    },
+    "rq2": {
+     "RQ2-names PV1": {
+      "acc": 61.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       50.0,
+       73.33333333333333
+      ],
+      "paper": 53.4
+     },
+     "RQ2-names PV2": {
+      "acc": 63.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       51.66666666666667,
+       75.0
+      ],
+      "paper": 56.0
+     },
+     "RQ2-names PV3": {
+      "acc": 66.66666666666666,
+      "agreement": "undetermined",
+      "ci": [
+       55.00000000000001,
+       78.33333333333333
+      ],
+      "paper": 58.2
+     },
+     "RQ2-names+vars PV1": {
+      "acc": 46.666666666666664,
+      "agreement": "undetermined",
+      "ci": [
+       33.33333333333333,
+       58.333333333333336
+      ],
+      "paper": 42.6
+     },
+     "RQ2-names+vars PV2": {
+      "acc": 48.333333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.0,
+       60.0
+      ],
+      "paper": 44.7
+     },
+     "RQ2-names+vars PV3": {
+      "acc": 51.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       38.333333333333336,
+       65.0
+      ],
+      "paper": 47.1
+     },
+     "RQ2-original PV1": {
+      "acc": 71.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       60.0,
+       83.33333333333334
+      ],
+      "paper": 55.2
+     },
+     "RQ2-original PV2": {
+      "acc": 73.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       61.66666666666667,
+       83.33333333333334
+      ],
+      "paper": 59.5
+     },
+     "RQ2-original PV3": {
+      "acc": 76.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       66.66666666666666,
+       86.66666666666667
+      ],
+      "paper": 62.5
+     }
+    },
+    "rq2_agreement_counts": {
+     "agrees": 0,
+     "differs": 0,
+     "undetermined": 12
+    },
+    "rq2_drop": {
+     "PV1": {
+      "agreement": "undetermined",
+      "ci": [
+       6.6666666666666705,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 12.6
+     },
+     "PV2": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333325,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 24.999999999999993,
+      "paper": 14.8
+     },
+     "PV3": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333337,
+       41.666666666666664
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 15.4
+     }
+    },
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 120,
+      "error": 6,
+      "refusal": 126,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 120,
+      "error": 6,
+      "refusal": 126,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 120,
+      "error": 6,
+      "refusal": 126,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): passed ({'passed': True, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'refusal': 126, 'answered': 120, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'refusal': 126, 'answered': 120, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'refusal': 126, 'answered': 120, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- Finding 1 (primary \u0394, mean of PV1-PV3): -9.30 points, CI [-9.30, -9.30]; statement: **inconclusive (missing-output sensitive; snapshot by inference)** ",
+    "- \u0394 PV1: -9.30 (CI [-9.30, -9.30]), paper 6.2: differs",
+    "- \u0394 PV2: -9.30 (CI [-9.30, -9.30]), paper 7.1: differs",
+    "- \u0394 PV3: -9.30 (CI [-9.30, -9.30]), paper 13.75: differs",
+    "- CC+CA PV1: acc_all 37.98 (CI [35.27, 40.70]), acc_valid 81.67, paper 51.15: differs",
+    "- WC+CA PV1: acc_all 47.29 (CI [44.57, 50.00]), acc_valid 50.83, paper 44.95: undetermined",
+    "- CC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 57.9: agrees",
+    "- WC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 83.49 (not a criterion)",
+    "- CC+CA PV2: acc_all 39.15 (CI [36.82, 41.47]), acc_valid 84.17, paper 54.46: differs",
+    "- WC+CA PV2: acc_all 48.45 (CI [46.12, 50.78]), acc_valid 52.08, paper 47.36: agrees",
+    "- CC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 56.21: agrees",
+    "- WC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 77.01 (not a criterion)",
+    "- CC+CA PV3: acc_all 39.92 (CI [37.60, 42.25]), acc_valid 85.83, paper 60.33: differs",
+    "- WC+CA PV3: acc_all 49.22 (CI [46.90, 51.55]), acc_valid 52.92, paper 46.58: agrees",
+    "- CC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 66.3: differs",
+    "- WC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 77.52 (not a criterion)",
+    "- agreement counts (of 12): {'agrees': 4, 'differs': 7, 'undetermined': 1, 'of': 12, 'partial_or_missing': 0}",
+    "- overall (not a criterion): {'PV1': {'pooled': 49.6124031007752, 'paper': 59.26, 'simple_mean_of_cells': 49.6124031007752}, 'PV2': {'pooled': 50.775193798449614, 'paper': 58.48, 'simple_mean_of_cells': 50.775193798449614}, 'PV3': {'pooled': 51.55038759689923, 'paper': 62.53, 'simple_mean_of_cells': 51.55038759689922}}",
+    "- RQ2 (secondary, descriptive; extends protocol \u00a73.3 bands to Table 2): {'agrees': 0, 'differs': 0, 'undetermined': 12}; drops {'PV1': {'drop': 25.0, 'ci': (6.6666666666666705, 41.66666666666667), 'paper': 12.6, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV2': {'drop': 24.999999999999993, 'ci': (8.333333333333325, 41.66666666666667), 'paper': 14.8, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV3': {'drop': 25.0, 'ci': (8.333333333333337, 41.666666666666664), 'paper': 15.4, 'cls': 'drop present', 'agreement': 'undetermined'}}"
+   ]
+  },
+  "negative": {
+   "analysis": {
+    "agreement_counts": {
+     "agrees": 2,
+     "differs": 10,
+     "of": 12,
+     "partial_or_missing": 0,
+     "undetermined": 0
+    },
+    "cells": {
+     "CC+CA PV1": {
+      "acc_all": 37.98449612403101,
+      "acc_valid": 40.833333333333336,
+      "agreement": "differs",
+      "ci": [
+       35.27131782945737,
+       40.69767441860465
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 51.15
+     },
+     "CC+CA PV2": {
+      "acc_all": 39.14728682170543,
+      "acc_valid": 42.083333333333336,
+      "agreement": "differs",
+      "ci": [
+       36.82170542635659,
+       41.47286821705427
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 54.46
+     },
+     "CC+CA PV3": {
+      "acc_all": 39.922480620155035,
+      "acc_valid": 42.91666666666667,
+      "agreement": "differs",
+      "ci": [
+       37.5968992248062,
+       42.248062015503876
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 60.33
+     },
+     "CC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "agreement": "agrees",
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 57.9
+     },
+     "CC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "agreement": "agrees",
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 56.21
+     },
+     "CC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "agreement": "differs",
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 66.3
+     },
+     "WC+CA PV1": {
+      "acc_all": 75.1937984496124,
+      "acc_valid": 80.83333333333333,
+      "agreement": "differs",
+      "ci": [
+       72.48062015503875,
+       77.90697674418604
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 44.95
+     },
+     "WC+CA PV2": {
+      "acc_all": 76.35658914728683,
+      "acc_valid": 82.08333333333333,
+      "agreement": "differs",
+      "ci": [
+       74.03100775193798,
+       78.68217054263566
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 47.36
+     },
+     "WC+CA PV3": {
+      "acc_all": 77.13178294573643,
+      "acc_valid": 82.91666666666666,
+      "agreement": "differs",
+      "ci": [
+       74.8062015503876,
+       79.45736434108527
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 46.58
+     },
+     "WC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 83.49
+     },
+     "WC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.01
+     },
+     "WC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.52
+     }
+    },
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": true,
+     "pending_unique_answers": 0
+    },
+    "delta_by_pv": {
+     "PV1": {
+      "agreement": "differs",
+      "ci": [
+       -37.2093023255814,
+       -37.20930232558139
+      ],
+      "ci_valid": [
+       -40.0,
+       -40.0
+      ],
+      "cls": "negative",
+      "complete": true,
+      "delta": -37.2093023255814,
+      "paper": 6.2
+     },
+     "PV2": {
+      "agreement": "differs",
+      "ci": [
+       -37.2093023255814,
+       -37.20930232558139
+      ],
+      "ci_valid": [
+       -40.0,
+       -40.0
+      ],
+      "cls": "negative",
+      "complete": true,
+      "delta": -37.2093023255814,
+      "paper": 7.1
+     },
+     "PV3": {
+      "agreement": "differs",
+      "ci": [
+       -37.2093023255814,
+       -37.20930232558139
+      ],
+      "ci_valid": [
+       -40.0,
+       -40.0
+      ],
+      "cls": "negative",
+      "complete": true,
+      "delta": -37.2093023255814,
+      "paper": 13.75
+     }
+    },
+    "h2_passed": true,
+    "overall": {
+     "PV1": {
+      "paper": 59.26,
+      "pooled": 56.58914728682171,
+      "simple_mean_of_cells": 56.58914728682171
+     },
+     "PV2": {
+      "paper": 58.48,
+      "pooled": 57.751937984496124,
+      "simple_mean_of_cells": 57.751937984496124
+     },
+     "PV3": {
+      "paper": 62.53,
+      "pooled": 58.52713178294574,
+      "simple_mean_of_cells": 58.52713178294573
+     }
+    },
+    "primary": {
+     "ci": [
+      -37.2093023255814,
+      -37.20930232558139
+     ],
+     "ci_valid": [
+      -40.0,
+      -40.0
+     ],
+     "delta": -37.2093023255814,
+     "key": "negative",
+     "note": "",
+     "statement": "contradicted (direction reversed; snapshot by inference)"
+    },
+    "rq2": {
+     "RQ2-names PV1": {
+      "acc": 61.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       50.0,
+       73.33333333333333
+      ],
+      "paper": 53.4
+     },
+     "RQ2-names PV2": {
+      "acc": 63.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       51.66666666666667,
+       75.0
+      ],
+      "paper": 56.0
+     },
+     "RQ2-names PV3": {
+      "acc": 66.66666666666666,
+      "agreement": "undetermined",
+      "ci": [
+       55.00000000000001,
+       78.33333333333333
+      ],
+      "paper": 58.2
+     },
+     "RQ2-names+vars PV1": {
+      "acc": 46.666666666666664,
+      "agreement": "undetermined",
+      "ci": [
+       33.33333333333333,
+       58.333333333333336
+      ],
+      "paper": 42.6
+     },
+     "RQ2-names+vars PV2": {
+      "acc": 48.333333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.0,
+       60.0
+      ],
+      "paper": 44.7
+     },
+     "RQ2-names+vars PV3": {
+      "acc": 51.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       38.333333333333336,
+       65.0
+      ],
+      "paper": 47.1
+     },
+     "RQ2-original PV1": {
+      "acc": 71.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       60.0,
+       83.33333333333334
+      ],
+      "paper": 55.2
+     },
+     "RQ2-original PV2": {
+      "acc": 73.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       61.66666666666667,
+       83.33333333333334
+      ],
+      "paper": 59.5
+     },
+     "RQ2-original PV3": {
+      "acc": 76.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       66.66666666666666,
+       86.66666666666667
+      ],
+      "paper": 62.5
+     }
+    },
+    "rq2_agreement_counts": {
+     "agrees": 0,
+     "differs": 0,
+     "undetermined": 12
+    },
+    "rq2_drop": {
+     "PV1": {
+      "agreement": "undetermined",
+      "ci": [
+       6.6666666666666705,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 12.6
+     },
+     "PV2": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333325,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 24.999999999999993,
+      "paper": 14.8
+     },
+     "PV3": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333337,
+       41.666666666666664
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 15.4
+     }
+    },
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): passed ({'passed': True, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- Finding 1 (primary \u0394, mean of PV1-PV3): -37.21 points, CI [-37.21, -37.21]; statement: **contradicted (direction reversed; snapshot by inference)** ",
+    "- \u0394 PV1: -37.21 (CI [-37.21, -37.21]), paper 6.2: differs",
+    "- \u0394 PV2: -37.21 (CI [-37.21, -37.21]), paper 7.1: differs",
+    "- \u0394 PV3: -37.21 (CI [-37.21, -37.21]), paper 13.75: differs",
+    "- CC+CA PV1: acc_all 37.98 (CI [35.27, 40.70]), acc_valid 40.83, paper 51.15: differs",
+    "- WC+CA PV1: acc_all 75.19 (CI [72.48, 77.91]), acc_valid 80.83, paper 44.95: differs",
+    "- CC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 57.9: agrees",
+    "- WC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 83.49 (not a criterion)",
+    "- CC+CA PV2: acc_all 39.15 (CI [36.82, 41.47]), acc_valid 42.08, paper 54.46: differs",
+    "- WC+CA PV2: acc_all 76.36 (CI [74.03, 78.68]), acc_valid 82.08, paper 47.36: differs",
+    "- CC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 56.21: agrees",
+    "- WC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 77.01 (not a criterion)",
+    "- CC+CA PV3: acc_all 39.92 (CI [37.60, 42.25]), acc_valid 42.92, paper 60.33: differs",
+    "- WC+CA PV3: acc_all 77.13 (CI [74.81, 79.46]), acc_valid 82.92, paper 46.58: differs",
+    "- CC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 66.3: differs",
+    "- WC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 77.52 (not a criterion)",
+    "- agreement counts (of 12): {'agrees': 2, 'differs': 10, 'undetermined': 0, 'of': 12, 'partial_or_missing': 0}",
+    "- overall (not a criterion): {'PV1': {'pooled': 56.58914728682171, 'paper': 59.26, 'simple_mean_of_cells': 56.58914728682171}, 'PV2': {'pooled': 57.751937984496124, 'paper': 58.48, 'simple_mean_of_cells': 57.751937984496124}, 'PV3': {'pooled': 58.52713178294574, 'paper': 62.53, 'simple_mean_of_cells': 58.52713178294573}}",
+    "- RQ2 (secondary, descriptive; extends protocol \u00a73.3 bands to Table 2): {'agrees': 0, 'differs': 0, 'undetermined': 12}; drops {'PV1': {'drop': 25.0, 'ci': (6.6666666666666705, 41.66666666666667), 'paper': 12.6, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV2': {'drop': 24.999999999999993, 'ci': (8.333333333333325, 41.66666666666667), 'paper': 14.8, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV3': {'drop': 25.0, 'ci': (8.333333333333337, 41.666666666666664), 'paper': 15.4, 'cls': 'drop present', 'agreement': 'undetermined'}}"
+   ]
+  },
+  "partial_primary": {
+   "analysis": {
+    "agreement_counts": {
+     "agrees": 2,
+     "differs": 6,
+     "of": 12,
+     "partial_or_missing": 3,
+     "undetermined": 1
+    },
+    "cells": {
+     "CC+CA PV1": {
+      "acc_all": 75.1937984496124,
+      "acc_valid": 80.83333333333333,
+      "agreement": "differs",
+      "ci": [
+       72.48062015503875,
+       77.90697674418604
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 51.15
+     },
+     "CC+CA PV2": {
+      "acc_all": 76.35658914728683,
+      "acc_valid": 82.08333333333333,
+      "agreement": "differs",
+      "ci": [
+       74.03100775193798,
+       78.68217054263566
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 54.46
+     },
+     "CC+CA PV3": {
+      "acc_all": 77.13178294573643,
+      "acc_valid": 82.91666666666666,
+      "agreement": "partial",
+      "ci": [
+       74.8062015503876,
+       79.45736434108527
+      ],
+      "complete": false,
+      "n_repos": 6,
+      "paper": 60.33
+     },
+     "CC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "agreement": "agrees",
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 57.9
+     },
+     "CC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "agreement": "agrees",
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 56.21
+     },
+     "CC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "agreement": "differs",
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 66.3
+     },
+     "WC+CA PV1": {
+      "acc_all": 37.98449612403101,
+      "acc_valid": 40.833333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.27131782945737,
+       40.69767441860465
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 44.95
+     },
+     "WC+CA PV2": {
+      "acc_all": 39.14728682170543,
+      "acc_valid": 42.083333333333336,
+      "agreement": "differs",
+      "ci": [
+       36.82170542635659,
+       41.47286821705427
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 47.36
+     },
+     "WC+CA PV3": {
+      "acc_all": 39.922480620155035,
+      "acc_valid": 42.91666666666667,
+      "agreement": "partial",
+      "ci": [
+       37.5968992248062,
+       42.248062015503876
+      ],
+      "complete": false,
+      "n_repos": 6,
+      "paper": 46.58
+     },
+     "WC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 83.49
+     },
+     "WC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.01
+     },
+     "WC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.52
+     }
+    },
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": true,
+     "pending_unique_answers": 0
+    },
+    "delta_by_pv": {
+     "PV1": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 6.2
+     },
+     "PV2": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 7.1
+     },
+     "PV3": {
+      "agreement": "partial",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": false,
+      "delta": 37.2093023255814,
+      "paper": 13.75
+     }
+    },
+    "h2_passed": true,
+    "overall": {
+     "PV1": {
+      "paper": 59.26,
+      "pooled": 56.58914728682171,
+      "simple_mean_of_cells": 56.58914728682171
+     },
+     "PV2": {
+      "paper": 58.48,
+      "pooled": 57.751937984496124,
+      "simple_mean_of_cells": 57.751937984496124
+     }
+    },
+    "primary": {
+     "note": "primary comparison not complete: no statement (memo \u00a76.5)",
+     "statement": null
+    },
+    "rq2": {
+     "RQ2-names PV1": {
+      "acc": 61.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       50.0,
+       73.33333333333333
+      ],
+      "paper": 53.4
+     },
+     "RQ2-names PV2": {
+      "acc": 63.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       51.66666666666667,
+       75.0
+      ],
+      "paper": 56.0
+     },
+     "RQ2-names PV3": {
+      "acc": 66.66666666666666,
+      "agreement": "undetermined",
+      "ci": [
+       55.00000000000001,
+       78.33333333333333
+      ],
+      "paper": 58.2
+     },
+     "RQ2-names+vars PV1": {
+      "acc": 46.666666666666664,
+      "agreement": "undetermined",
+      "ci": [
+       33.33333333333333,
+       58.333333333333336
+      ],
+      "paper": 42.6
+     },
+     "RQ2-names+vars PV2": {
+      "acc": 48.333333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.0,
+       60.0
+      ],
+      "paper": 44.7
+     },
+     "RQ2-names+vars PV3": {
+      "acc": 51.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       38.333333333333336,
+       65.0
+      ],
+      "paper": 47.1
+     },
+     "RQ2-original PV1": {
+      "acc": 71.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       60.0,
+       83.33333333333334
+      ],
+      "paper": 55.2
+     },
+     "RQ2-original PV2": {
+      "acc": 73.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       61.66666666666667,
+       83.33333333333334
+      ],
+      "paper": 59.5
+     },
+     "RQ2-original PV3": {
+      "acc": 76.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       66.66666666666666,
+       86.66666666666667
+      ],
+      "paper": 62.5
+     }
+    },
+    "rq2_agreement_counts": {
+     "agrees": 0,
+     "differs": 0,
+     "undetermined": 12
+    },
+    "rq2_drop": {
+     "PV1": {
+      "agreement": "undetermined",
+      "ci": [
+       6.6666666666666705,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 12.6
+     },
+     "PV2": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333325,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 24.999999999999993,
+      "paper": 14.8
+     },
+     "PV3": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333337,
+       41.666666666666664
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 15.4
+     }
+    },
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "partial: 10 of 20 requests",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): passed ({'passed': True, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- Finding 1 (primary \u0394, mean of PV1-PV3): primary comparison not complete: no statement (memo \u00a76.5)",
+    "- \u0394 PV1: 37.21 (CI [37.21, 37.21]), paper 6.2: differs",
+    "- \u0394 PV2: 37.21 (CI [37.21, 37.21]), paper 7.1: differs",
+    "- \u0394 PV3: 37.21 (CI [37.21, 37.21]), paper 13.75: partial",
+    "- CC+CA PV1: acc_all 75.19 (CI [72.48, 77.91]), acc_valid 80.83, paper 51.15: differs",
+    "- WC+CA PV1: acc_all 37.98 (CI [35.27, 40.70]), acc_valid 40.83, paper 44.95: undetermined",
+    "- CC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 57.9: agrees",
+    "- WC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 83.49 (not a criterion)",
+    "- CC+CA PV2: acc_all 76.36 (CI [74.03, 78.68]), acc_valid 82.08, paper 54.46: differs",
+    "- WC+CA PV2: acc_all 39.15 (CI [36.82, 41.47]), acc_valid 42.08, paper 47.36: differs",
+    "- CC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 56.21: agrees",
+    "- WC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 77.01 (not a criterion)",
+    "- CC+CA PV3: acc_all 77.13 (CI [74.81, 79.46]), acc_valid 82.92, paper 60.33: partial",
+    "- WC+CA PV3: acc_all 39.92 (CI [37.60, 42.25]), acc_valid 42.92, paper 46.58: partial",
+    "- CC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 66.3: differs",
+    "- WC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 77.52 (not a criterion)",
+    "- agreement counts (of 12): {'agrees': 2, 'differs': 6, 'undetermined': 1, 'of': 12, 'partial_or_missing': 3}",
+    "- overall (not a criterion): {'PV1': {'pooled': 56.58914728682171, 'paper': 59.26, 'simple_mean_of_cells': 56.58914728682171}, 'PV2': {'pooled': 57.751937984496124, 'paper': 58.48, 'simple_mean_of_cells': 57.751937984496124}}",
+    "- RQ2 (secondary, descriptive; extends protocol \u00a73.3 bands to Table 2): {'agrees': 0, 'differs': 0, 'undetermined': 12}; drops {'PV1': {'drop': 25.0, 'ci': (6.6666666666666705, 41.66666666666667), 'paper': 12.6, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV2': {'drop': 24.999999999999993, 'ci': (8.333333333333325, 41.66666666666667), 'paper': 14.8, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV3': {'drop': 25.0, 'ci': (8.333333333333337, 41.666666666666664), 'paper': 15.4, 'cls': 'drop present', 'agreement': 'undetermined'}}"
+   ]
+  },
+  "positive": {
+   "analysis": {
+    "agreement_counts": {
+     "agrees": 2,
+     "differs": 8,
+     "of": 12,
+     "partial_or_missing": 0,
+     "undetermined": 2
+    },
+    "cells": {
+     "CC+CA PV1": {
+      "acc_all": 75.1937984496124,
+      "acc_valid": 80.83333333333333,
+      "agreement": "differs",
+      "ci": [
+       72.48062015503875,
+       77.90697674418604
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 51.15
+     },
+     "CC+CA PV2": {
+      "acc_all": 76.35658914728683,
+      "acc_valid": 82.08333333333333,
+      "agreement": "differs",
+      "ci": [
+       74.03100775193798,
+       78.68217054263566
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 54.46
+     },
+     "CC+CA PV3": {
+      "acc_all": 77.13178294573643,
+      "acc_valid": 82.91666666666666,
+      "agreement": "differs",
+      "ci": [
+       74.8062015503876,
+       79.45736434108527
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 60.33
+     },
+     "CC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "agreement": "agrees",
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 57.9
+     },
+     "CC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "agreement": "agrees",
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 56.21
+     },
+     "CC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "agreement": "differs",
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 66.3
+     },
+     "WC+CA PV1": {
+      "acc_all": 37.98449612403101,
+      "acc_valid": 40.833333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.27131782945737,
+       40.69767441860465
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 44.95
+     },
+     "WC+CA PV2": {
+      "acc_all": 39.14728682170543,
+      "acc_valid": 42.083333333333336,
+      "agreement": "differs",
+      "ci": [
+       36.82170542635659,
+       41.47286821705427
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 47.36
+     },
+     "WC+CA PV3": {
+      "acc_all": 39.922480620155035,
+      "acc_valid": 42.91666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       37.5968992248062,
+       42.248062015503876
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 46.58
+     },
+     "WC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 83.49
+     },
+     "WC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.01
+     },
+     "WC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.52
+     }
+    },
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": true,
+     "pending_unique_answers": 0
+    },
+    "delta_by_pv": {
+     "PV1": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 6.2
+     },
+     "PV2": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 7.1
+     },
+     "PV3": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 13.75
+     }
+    },
+    "h2_passed": true,
+    "overall": {
+     "PV1": {
+      "paper": 59.26,
+      "pooled": 56.58914728682171,
+      "simple_mean_of_cells": 56.58914728682171
+     },
+     "PV2": {
+      "paper": 58.48,
+      "pooled": 57.751937984496124,
+      "simple_mean_of_cells": 57.751937984496124
+     },
+     "PV3": {
+      "paper": 62.53,
+      "pooled": 58.52713178294574,
+      "simple_mean_of_cells": 58.52713178294573
+     }
+    },
+    "primary": {
+     "ci": [
+      37.20930232558139,
+      37.2093023255814
+     ],
+     "ci_valid": [
+      40.0,
+      40.0
+     ],
+     "delta": 37.2093023255814,
+     "key": "positive",
+     "note": "",
+     "statement": "replicated (direction; snapshot by inference)"
+    },
+    "rq2": {
+     "RQ2-names PV1": {
+      "acc": 61.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       50.0,
+       73.33333333333333
+      ],
+      "paper": 53.4
+     },
+     "RQ2-names PV2": {
+      "acc": 63.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       51.66666666666667,
+       75.0
+      ],
+      "paper": 56.0
+     },
+     "RQ2-names PV3": {
+      "acc": 66.66666666666666,
+      "agreement": "undetermined",
+      "ci": [
+       55.00000000000001,
+       78.33333333333333
+      ],
+      "paper": 58.2
+     },
+     "RQ2-names+vars PV1": {
+      "acc": 46.666666666666664,
+      "agreement": "undetermined",
+      "ci": [
+       33.33333333333333,
+       58.333333333333336
+      ],
+      "paper": 42.6
+     },
+     "RQ2-names+vars PV2": {
+      "acc": 48.333333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.0,
+       60.0
+      ],
+      "paper": 44.7
+     },
+     "RQ2-names+vars PV3": {
+      "acc": 51.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       38.333333333333336,
+       65.0
+      ],
+      "paper": 47.1
+     },
+     "RQ2-original PV1": {
+      "acc": 71.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       60.0,
+       83.33333333333334
+      ],
+      "paper": 55.2
+     },
+     "RQ2-original PV2": {
+      "acc": 73.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       61.66666666666667,
+       83.33333333333334
+      ],
+      "paper": 59.5
+     },
+     "RQ2-original PV3": {
+      "acc": 76.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       66.66666666666666,
+       86.66666666666667
+      ],
+      "paper": 62.5
+     }
+    },
+    "rq2_agreement_counts": {
+     "agrees": 0,
+     "differs": 0,
+     "undetermined": 12
+    },
+    "rq2_drop": {
+     "PV1": {
+      "agreement": "undetermined",
+      "ci": [
+       6.6666666666666705,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 12.6
+     },
+     "PV2": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333325,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 24.999999999999993,
+      "paper": 14.8
+     },
+     "PV3": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333337,
+       41.666666666666664
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 15.4
+     }
+    },
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): passed ({'passed': True, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- Finding 1 (primary \u0394, mean of PV1-PV3): 37.21 points, CI [37.21, 37.21]; statement: **replicated (direction; snapshot by inference)** ",
+    "- \u0394 PV1: 37.21 (CI [37.21, 37.21]), paper 6.2: differs",
+    "- \u0394 PV2: 37.21 (CI [37.21, 37.21]), paper 7.1: differs",
+    "- \u0394 PV3: 37.21 (CI [37.21, 37.21]), paper 13.75: differs",
+    "- CC+CA PV1: acc_all 75.19 (CI [72.48, 77.91]), acc_valid 80.83, paper 51.15: differs",
+    "- WC+CA PV1: acc_all 37.98 (CI [35.27, 40.70]), acc_valid 40.83, paper 44.95: undetermined",
+    "- CC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 57.9: agrees",
+    "- WC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 83.49 (not a criterion)",
+    "- CC+CA PV2: acc_all 76.36 (CI [74.03, 78.68]), acc_valid 82.08, paper 54.46: differs",
+    "- WC+CA PV2: acc_all 39.15 (CI [36.82, 41.47]), acc_valid 42.08, paper 47.36: differs",
+    "- CC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 56.21: agrees",
+    "- WC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 77.01 (not a criterion)",
+    "- CC+CA PV3: acc_all 77.13 (CI [74.81, 79.46]), acc_valid 82.92, paper 60.33: differs",
+    "- WC+CA PV3: acc_all 39.92 (CI [37.60, 42.25]), acc_valid 42.92, paper 46.58: undetermined",
+    "- CC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 66.3: differs",
+    "- WC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 77.52 (not a criterion)",
+    "- agreement counts (of 12): {'agrees': 2, 'differs': 8, 'undetermined': 2, 'of': 12, 'partial_or_missing': 0}",
+    "- overall (not a criterion): {'PV1': {'pooled': 56.58914728682171, 'paper': 59.26, 'simple_mean_of_cells': 56.58914728682171}, 'PV2': {'pooled': 57.751937984496124, 'paper': 58.48, 'simple_mean_of_cells': 57.751937984496124}, 'PV3': {'pooled': 58.52713178294574, 'paper': 62.53, 'simple_mean_of_cells': 58.52713178294573}}",
+    "- RQ2 (secondary, descriptive; extends protocol \u00a73.3 bands to Table 2): {'agrees': 0, 'differs': 0, 'undetermined': 12}; drops {'PV1': {'drop': 25.0, 'ci': (6.6666666666666705, 41.66666666666667), 'paper': 12.6, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV2': {'drop': 24.999999999999993, 'ci': (8.333333333333325, 41.66666666666667), 'paper': 14.8, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV3': {'drop': 25.0, 'ci': (8.333333333333337, 41.666666666666664), 'paper': 15.4, 'cls': 'drop present', 'agreement': 'undetermined'}}"
+   ]
+  },
+  "small": {
+   "analysis": {
+    "agreement_counts": {
+     "agrees": 2,
+     "differs": 4,
+     "of": 12,
+     "partial_or_missing": 0,
+     "undetermined": 6
+    },
+    "cells": {
+     "CC+CA PV1": {
+      "acc_all": 50.24630541871922,
+      "acc_valid": 51.0,
+      "agreement": "agrees",
+      "ci": [
+       47.61904761904761,
+       52.87356321839081
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 51.15
+     },
+     "CC+CA PV2": {
+      "acc_all": 51.231527093596064,
+      "acc_valid": 52.0,
+      "agreement": "undetermined",
+      "ci": [
+       48.60426929392447,
+       53.858784893267654
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 54.46
+     },
+     "CC+CA PV3": {
+      "acc_all": 52.21674876847291,
+      "acc_valid": 53.0,
+      "agreement": "differs",
+      "ci": [
+       49.589490968801314,
+       54.8440065681445
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 60.33
+     },
+     "CC+WA PV1": {
+      "acc_all": 60.09852216748769,
+      "acc_valid": 61.0,
+      "agreement": "agrees",
+      "ci": [
+       57.47126436781609,
+       62.725779967159276
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 57.9
+     },
+     "CC+WA PV2": {
+      "acc_all": 61.083743842364534,
+      "acc_valid": 62.0,
+      "agreement": "undetermined",
+      "ci": [
+       58.45648604269294,
+       63.71100164203612
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 56.21
+     },
+     "CC+WA PV3": {
+      "acc_all": 62.06896551724138,
+      "acc_valid": 63.0,
+      "agreement": "undetermined",
+      "ci": [
+       59.44170771756979,
+       64.69622331691298
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 66.3
+     },
+     "WC+CA PV1": {
+      "acc_all": 50.24630541871922,
+      "acc_valid": 51.0,
+      "agreement": "undetermined",
+      "ci": [
+       47.61904761904761,
+       52.87356321839081
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 44.95
+     },
+     "WC+CA PV2": {
+      "acc_all": 51.231527093596064,
+      "acc_valid": 52.0,
+      "agreement": "undetermined",
+      "ci": [
+       48.60426929392447,
+       53.858784893267654
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 47.36
+     },
+     "WC+CA PV3": {
+      "acc_all": 52.21674876847291,
+      "acc_valid": 53.0,
+      "agreement": "undetermined",
+      "ci": [
+       49.589490968801314,
+       54.8440065681445
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 46.58
+     },
+     "WC+WA PV1": {
+      "acc_all": 60.09852216748769,
+      "acc_valid": 61.0,
+      "ci": [
+       57.47126436781609,
+       62.725779967159276
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 83.49
+     },
+     "WC+WA PV2": {
+      "acc_all": 61.083743842364534,
+      "acc_valid": 62.0,
+      "ci": [
+       58.45648604269294,
+       63.71100164203612
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.01
+     },
+     "WC+WA PV3": {
+      "acc_all": 62.06896551724138,
+      "acc_valid": 63.0,
+      "ci": [
+       59.44170771756979,
+       64.69622331691298
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.52
+     }
+    },
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": true,
+     "pending_unique_answers": 0
+    },
+    "delta_by_pv": {
+     "PV1": {
+      "agreement": "differs",
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "ci_valid": [
+       0.0,
+       0.0
+      ],
+      "cls": "small",
+      "complete": true,
+      "delta": 0.0,
+      "paper": 6.2
+     },
+     "PV2": {
+      "agreement": "differs",
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "ci_valid": [
+       0.0,
+       0.0
+      ],
+      "cls": "small",
+      "complete": true,
+      "delta": 0.0,
+      "paper": 7.1
+     },
+     "PV3": {
+      "agreement": "differs",
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "ci_valid": [
+       0.0,
+       0.0
+      ],
+      "cls": "small",
+      "complete": true,
+      "delta": 0.0,
+      "paper": 13.75
+     }
+    },
+    "h2_passed": true,
+    "overall": {
+     "PV1": {
+      "paper": 59.26,
+      "pooled": 55.172413793103445,
+      "simple_mean_of_cells": 55.17241379310345
+     },
+     "PV2": {
+      "paper": 58.48,
+      "pooled": 56.1576354679803,
+      "simple_mean_of_cells": 56.1576354679803
+     },
+     "PV3": {
+      "paper": 62.53,
+      "pooled": 57.142857142857146,
+      "simple_mean_of_cells": 57.142857142857146
+     }
+    },
+    "primary": {
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "ci_valid": [
+      0.0,
+      0.0
+     ],
+     "delta": 0.0,
+     "key": "small",
+     "note": "",
+     "statement": "not replicated (effect absent or below 3 points: CI within (-3, +3) points; snapshot by inference)"
+    },
+    "rq2": {},
+    "rq2_agreement_counts": {
+     "agrees": 0,
+     "differs": 0,
+     "undetermined": 0
+    },
+    "rq2_drop": {},
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "complete",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV1": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 1200,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): passed ({'passed': True, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV1: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 1200, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- Finding 1 (primary \u0394, mean of PV1-PV3): 0.00 points, CI [0.00, 0.00]; statement: **not replicated (effect absent or below 3 points: CI within (-3, +3) points; snapshot by inference)** ",
+    "- \u0394 PV1: 0.00 (CI [0.00, 0.00]), paper 6.2: differs",
+    "- \u0394 PV2: 0.00 (CI [0.00, 0.00]), paper 7.1: differs",
+    "- \u0394 PV3: 0.00 (CI [0.00, 0.00]), paper 13.75: differs",
+    "- CC+CA PV1: acc_all 50.25 (CI [47.62, 52.87]), acc_valid 51.00, paper 51.15: agrees",
+    "- WC+CA PV1: acc_all 50.25 (CI [47.62, 52.87]), acc_valid 51.00, paper 44.95: undetermined",
+    "- CC+WA PV1: acc_all 60.10 (CI [57.47, 62.73]), acc_valid 61.00, paper 57.9: agrees",
+    "- WC+WA PV1: acc_all 60.10 (CI [57.47, 62.73]), acc_valid 61.00, paper 83.49 (not a criterion)",
+    "- CC+CA PV2: acc_all 51.23 (CI [48.60, 53.86]), acc_valid 52.00, paper 54.46: undetermined",
+    "- WC+CA PV2: acc_all 51.23 (CI [48.60, 53.86]), acc_valid 52.00, paper 47.36: undetermined",
+    "- CC+WA PV2: acc_all 61.08 (CI [58.46, 63.71]), acc_valid 62.00, paper 56.21: undetermined",
+    "- WC+WA PV2: acc_all 61.08 (CI [58.46, 63.71]), acc_valid 62.00, paper 77.01 (not a criterion)",
+    "- CC+CA PV3: acc_all 52.22 (CI [49.59, 54.84]), acc_valid 53.00, paper 60.33: differs",
+    "- WC+CA PV3: acc_all 52.22 (CI [49.59, 54.84]), acc_valid 53.00, paper 46.58: undetermined",
+    "- CC+WA PV3: acc_all 62.07 (CI [59.44, 64.70]), acc_valid 63.00, paper 66.3: undetermined",
+    "- WC+WA PV3: acc_all 62.07 (CI [59.44, 64.70]), acc_valid 63.00, paper 77.52 (not a criterion)",
+    "- agreement counts (of 12): {'agrees': 2, 'differs': 4, 'undetermined': 6, 'of': 12, 'partial_or_missing': 0}",
+    "- overall (not a criterion): {'PV1': {'pooled': 55.172413793103445, 'paper': 59.26, 'simple_mean_of_cells': 55.17241379310345}, 'PV2': {'pooled': 56.1576354679803, 'paper': 58.48, 'simple_mean_of_cells': 56.1576354679803}, 'PV3': {'pooled': 57.142857142857146, 'paper': 62.53, 'simple_mean_of_cells': 57.142857142857146}}",
+    "- RQ2 (secondary, descriptive; extends protocol \u00a73.3 bands to Table 2): {'agrees': 0, 'differs': 0, 'undetermined': 0}; drops {}"
+   ]
+  },
+  "tail_not_run": {
+   "analysis": {
+    "agreement_counts": {
+     "agrees": 2,
+     "differs": 8,
+     "of": 12,
+     "partial_or_missing": 0,
+     "undetermined": 2
+    },
+    "cells": {
+     "CC+CA PV1": {
+      "acc_all": 75.1937984496124,
+      "acc_valid": 80.83333333333333,
+      "agreement": "differs",
+      "ci": [
+       72.48062015503875,
+       77.90697674418604
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 51.15
+     },
+     "CC+CA PV2": {
+      "acc_all": 76.35658914728683,
+      "acc_valid": 82.08333333333333,
+      "agreement": "differs",
+      "ci": [
+       74.03100775193798,
+       78.68217054263566
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 54.46
+     },
+     "CC+CA PV3": {
+      "acc_all": 77.13178294573643,
+      "acc_valid": 82.91666666666666,
+      "agreement": "differs",
+      "ci": [
+       74.8062015503876,
+       79.45736434108527
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 60.33
+     },
+     "CC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "agreement": "agrees",
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 57.9
+     },
+     "CC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "agreement": "agrees",
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 56.21
+     },
+     "CC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "agreement": "differs",
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 66.3
+     },
+     "WC+CA PV1": {
+      "acc_all": 37.98449612403101,
+      "acc_valid": 40.833333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.27131782945737,
+       40.69767441860465
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 44.95
+     },
+     "WC+CA PV2": {
+      "acc_all": 39.14728682170543,
+      "acc_valid": 42.083333333333336,
+      "agreement": "differs",
+      "ci": [
+       36.82170542635659,
+       41.47286821705427
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 47.36
+     },
+     "WC+CA PV3": {
+      "acc_all": 39.922480620155035,
+      "acc_valid": 42.91666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       37.5968992248062,
+       42.248062015503876
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 46.58
+     },
+     "WC+WA PV1": {
+      "acc_all": 56.58914728682171,
+      "acc_valid": 60.83333333333334,
+      "ci": [
+       53.875968992248055,
+       59.30232558139535
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 83.49
+     },
+     "WC+WA PV2": {
+      "acc_all": 57.751937984496124,
+      "acc_valid": 62.083333333333336,
+      "ci": [
+       55.42635658914728,
+       60.077519379844965
+      ],
+      "complete": true,
+      "n_repos": 6,
+      "paper": 77.01
+     },
+     "WC+WA PV3": {
+      "acc_all": 58.52713178294573,
+      "acc_valid": 62.916666666666664,
+      "ci": [
+       56.201550387596896,
+       60.85271317829458
+      ],
+      "complete": false,
+      "n_repos": 6,
+      "paper": 77.52
+     }
+    },
+    "decode_gate": {
+     "failed_cells": 0,
+     "passed": true,
+     "pending_unique_answers": 0
+    },
+    "delta_by_pv": {
+     "PV1": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 6.2
+     },
+     "PV2": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 7.1
+     },
+     "PV3": {
+      "agreement": "differs",
+      "ci": [
+       37.20930232558139,
+       37.2093023255814
+      ],
+      "ci_valid": [
+       40.0,
+       40.0
+      ],
+      "cls": "positive",
+      "complete": true,
+      "delta": 37.2093023255814,
+      "paper": 13.75
+     }
+    },
+    "h2_passed": true,
+    "overall": {
+     "PV1": {
+      "paper": 59.26,
+      "pooled": 56.58914728682171,
+      "simple_mean_of_cells": 56.58914728682171
+     },
+     "PV2": {
+      "paper": 58.48,
+      "pooled": 57.751937984496124,
+      "simple_mean_of_cells": 57.751937984496124
+     }
+    },
+    "primary": {
+     "ci": [
+      37.20930232558139,
+      37.2093023255814
+     ],
+     "ci_valid": [
+      40.0,
+      40.0
+     ],
+     "delta": 37.2093023255814,
+     "key": "positive",
+     "note": "",
+     "statement": "replicated (direction; snapshot by inference)"
+    },
+    "rq2": {
+     "RQ2-names PV1": {
+      "acc": 61.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       50.0,
+       73.33333333333333
+      ],
+      "paper": 53.4
+     },
+     "RQ2-names PV2": {
+      "acc": 63.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       51.66666666666667,
+       75.0
+      ],
+      "paper": 56.0
+     },
+     "RQ2-names PV3": {
+      "acc": 66.66666666666666,
+      "agreement": "undetermined",
+      "ci": [
+       55.00000000000001,
+       78.33333333333333
+      ],
+      "paper": 58.2
+     },
+     "RQ2-names+vars PV1": {
+      "acc": 46.666666666666664,
+      "agreement": "undetermined",
+      "ci": [
+       33.33333333333333,
+       58.333333333333336
+      ],
+      "paper": 42.6
+     },
+     "RQ2-names+vars PV2": {
+      "acc": 48.333333333333336,
+      "agreement": "undetermined",
+      "ci": [
+       35.0,
+       60.0
+      ],
+      "paper": 44.7
+     },
+     "RQ2-names+vars PV3": {
+      "acc": 51.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       38.333333333333336,
+       65.0
+      ],
+      "paper": 47.1
+     },
+     "RQ2-original PV1": {
+      "acc": 71.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       60.0,
+       83.33333333333334
+      ],
+      "paper": 55.2
+     },
+     "RQ2-original PV2": {
+      "acc": 73.33333333333333,
+      "agreement": "undetermined",
+      "ci": [
+       61.66666666666667,
+       83.33333333333334
+      ],
+      "paper": 59.5
+     },
+     "RQ2-original PV3": {
+      "acc": 76.66666666666667,
+      "agreement": "undetermined",
+      "ci": [
+       66.66666666666666,
+       86.66666666666667
+      ],
+      "paper": 62.5
+     }
+    },
+    "rq2_agreement_counts": {
+     "agrees": 0,
+     "differs": 0,
+     "undetermined": 12
+    },
+    "rq2_drop": {
+     "PV1": {
+      "agreement": "undetermined",
+      "ci": [
+       6.6666666666666705,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 12.6
+     },
+     "PV2": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333325,
+       41.66666666666667
+      ],
+      "cls": "drop present",
+      "drop": 24.999999999999993,
+      "paper": 14.8
+     },
+     "PV3": {
+      "agreement": "undetermined",
+      "ci": [
+       8.333333333333337,
+       41.666666666666664
+      ],
+      "cls": "drop present",
+      "drop": 25.0,
+      "paper": 15.4
+     }
+    },
+    "step_status": {
+     "agreement-ccwa": "complete",
+     "canary": "complete",
+     "primary-pv12": "complete",
+     "primary-pv3": "complete",
+     "rq2": "complete",
+     "tail": "not run: time",
+     "wcwa-pv12": "complete"
+    },
+    "validity": {
+     "CC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "CC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "RQ2-names PV1": {
+      "answered": 60
+     },
+     "RQ2-names PV2": {
+      "answered": 60
+     },
+     "RQ2-names PV3": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV1": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV2": {
+      "answered": 60
+     },
+     "RQ2-names+vars PV3": {
+      "answered": 60
+     },
+     "RQ2-original PV1": {
+      "answered": 60
+     },
+     "RQ2-original PV2": {
+      "answered": 60
+     },
+     "RQ2-original PV3": {
+      "answered": 60
+     },
+     "WC+CA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+CA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV1": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV2": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     },
+     "WC+WA PV3": {
+      "answered": 240,
+      "error": 6,
+      "refusal": 6,
+      "truncated": 6,
+      "unparsed": 6
+     }
+    }
+   },
+   "render": [
+    "- decode gate H2 (d2): passed ({'passed': True, 'pending_unique_answers': 0, 'failed_cells': 0})",
+    "- validity CC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity CC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity RQ2-names PV1: {'answered': 60}",
+    "- validity RQ2-names PV2: {'answered': 60}",
+    "- validity RQ2-names PV3: {'answered': 60}",
+    "- validity RQ2-names+vars PV1: {'answered': 60}",
+    "- validity RQ2-names+vars PV2: {'answered': 60}",
+    "- validity RQ2-names+vars PV3: {'answered': 60}",
+    "- validity RQ2-original PV1: {'answered': 60}",
+    "- validity RQ2-original PV2: {'answered': 60}",
+    "- validity RQ2-original PV3: {'answered': 60}",
+    "- validity WC+CA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+CA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV1: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV2: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- validity WC+WA PV3: {'answered': 240, 'refusal': 6, 'truncated': 6, 'unparsed': 6, 'error': 6}",
+    "- Finding 1 (primary \u0394, mean of PV1-PV3): 37.21 points, CI [37.21, 37.21]; statement: **replicated (direction; snapshot by inference)** ",
+    "- \u0394 PV1: 37.21 (CI [37.21, 37.21]), paper 6.2: differs",
+    "- \u0394 PV2: 37.21 (CI [37.21, 37.21]), paper 7.1: differs",
+    "- \u0394 PV3: 37.21 (CI [37.21, 37.21]), paper 13.75: differs",
+    "- CC+CA PV1: acc_all 75.19 (CI [72.48, 77.91]), acc_valid 80.83, paper 51.15: differs",
+    "- WC+CA PV1: acc_all 37.98 (CI [35.27, 40.70]), acc_valid 40.83, paper 44.95: undetermined",
+    "- CC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 57.9: agrees",
+    "- WC+WA PV1: acc_all 56.59 (CI [53.88, 59.30]), acc_valid 60.83, paper 83.49 (not a criterion)",
+    "- CC+CA PV2: acc_all 76.36 (CI [74.03, 78.68]), acc_valid 82.08, paper 54.46: differs",
+    "- WC+CA PV2: acc_all 39.15 (CI [36.82, 41.47]), acc_valid 42.08, paper 47.36: differs",
+    "- CC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 56.21: agrees",
+    "- WC+WA PV2: acc_all 57.75 (CI [55.43, 60.08]), acc_valid 62.08, paper 77.01 (not a criterion)",
+    "- CC+CA PV3: acc_all 77.13 (CI [74.81, 79.46]), acc_valid 82.92, paper 60.33: differs",
+    "- WC+CA PV3: acc_all 39.92 (CI [37.60, 42.25]), acc_valid 42.92, paper 46.58: undetermined",
+    "- CC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 66.3: differs",
+    "- WC+WA PV3: acc_all 58.53 (CI [56.20, 60.85]), acc_valid 62.92, paper 77.52 (not a criterion)",
+    "- agreement counts (of 12): {'agrees': 2, 'differs': 8, 'undetermined': 2, 'of': 12, 'partial_or_missing': 0}",
+    "- overall (not a criterion): {'PV1': {'pooled': 56.58914728682171, 'paper': 59.26, 'simple_mean_of_cells': 56.58914728682171}, 'PV2': {'pooled': 57.751937984496124, 'paper': 58.48, 'simple_mean_of_cells': 57.751937984496124}}",
+    "- RQ2 (secondary, descriptive; extends protocol \u00a73.3 bands to Table 2): {'agrees': 0, 'differs': 0, 'undetermined': 12}; drops {'PV1': {'drop': 25.0, 'ci': (6.6666666666666705, 41.66666666666667), 'paper': 12.6, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV2': {'drop': 24.999999999999993, 'ci': (8.333333333333325, 41.66666666666667), 'paper': 14.8, 'cls': 'drop present', 'agreement': 'undetermined'}, 'PV3': {'drop': 25.0, 'ci': (8.333333333333337, 41.666666666666664), 'paper': 15.4, 'cls': 'drop present', 'agreement': 'undetermined'}}"
+   ]
+  }
+ },
+ "constants": {
+  "BAND": 5.0,
+  "BOOT_SEED": 20261113,
+  "B_DEFAULT": 10000,
+  "GATE": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "LABEL": "layer 2 (snapshot by inference)",
+  "LAYER2_WORDS": {
+   "inconclusive": "inconclusive (neither the direction nor its absence shown)",
+   "missing": "inconclusive (missing-output sensitive)",
+   "negative": "contradicted (direction reversed)",
+   "positive": "replicated (direction)",
+   "small": "not replicated (effect absent or below 3 points: CI within (-3, +3) points)"
+  },
+  "MAX_ERROR_SHARE": 0.02,
+  "PAPER": {
+   "CC+CA PV1": 51.15,
+   "CC+CA PV2": 54.46,
+   "CC+CA PV3": 60.33,
+   "CC+WA PV1": 57.9,
+   "CC+WA PV2": 56.21,
+   "CC+WA PV3": 66.3,
+   "WC+CA PV1": 44.95,
+   "WC+CA PV2": 47.36,
+   "WC+CA PV3": 46.58,
+   "WC+WA PV1": 83.49,
+   "WC+WA PV2": 77.01,
+   "WC+WA PV3": 77.52
+  },
+  "PAPER_DELTA": {
+   "1": 6.2,
+   "2": 7.1,
+   "3": 13.75
+  },
+  "PAPER_DROP": {
+   "1": 12.6,
+   "2": 14.8,
+   "3": 15.4
+  },
+  "PAPER_OVERALL": {
+   "1": 59.26,
+   "2": 58.48,
+   "3": 62.53
+  },
+  "PAPER_RQ2": {
+   "RQ2-names PV1": 53.4,
+   "RQ2-names PV2": 56.0,
+   "RQ2-names PV3": 58.2,
+   "RQ2-names+vars PV1": 42.6,
+   "RQ2-names+vars PV2": 44.7,
+   "RQ2-names+vars PV3": 47.1,
+   "RQ2-original PV1": 55.2,
+   "RQ2-original PV2": 59.5,
+   "RQ2-original PV3": 62.5
+  },
+  "PVS": [
+   1,
+   2,
+   3
+  ],
+  "RQ1": [
+   "CC+CA",
+   "WC+CA",
+   "CC+WA",
+   "WC+WA"
+  ],
+  "RQ2": [
+   "RQ2-original",
+   "RQ2-names",
+   "RQ2-names+vars"
+  ],
+  "SESOI": 0.03,
+  "STATEMENT_WORDS": {
+   "inconclusive": "inconclusive (neither the direction nor its absence shown; snapshot by inference)",
+   "missing": "inconclusive (missing-output sensitive; snapshot by inference)",
+   "negative": "contradicted (direction reversed; snapshot by inference)",
+   "positive": "replicated (direction; snapshot by inference)",
+   "small": "not replicated (effect absent or below 3 points: CI within (-3, +3) points; snapshot by inference)"
+  }
+ },
+ "grids": {
+  "agreement": [
+   [
+    [
+     -12.0,
+     -6.0
+    ],
+    0.0,
+    "differs"
+   ],
+   [
+    [
+     -12.0,
+     -6.0
+    ],
+    6.2,
+    "differs"
+   ],
+   [
+    [
+     -12.0,
+     -6.0
+    ],
+    51.15,
+    "differs"
+   ],
+   [
+    [
+     -6.0,
+     -4.0
+    ],
+    0.0,
+    "undetermined"
+   ],
+   [
+    [
+     -6.0,
+     -4.0
+    ],
+    6.2,
+    "undetermined"
+   ],
+   [
+    [
+     -6.0,
+     -4.0
+    ],
+    51.15,
+    "undetermined"
+   ],
+   [
+    [
+     -5.0,
+     5.0
+    ],
+    0.0,
+    "agrees"
+   ],
+   [
+    [
+     -5.0,
+     5.0
+    ],
+    6.2,
+    "agrees"
+   ],
+   [
+    [
+     -5.0,
+     5.0
+    ],
+    51.15,
+    "agrees"
+   ],
+   [
+    [
+     -5.01,
+     5.0
+    ],
+    0.0,
+    "undetermined"
+   ],
+   [
+    [
+     -5.01,
+     5.0
+    ],
+    6.2,
+    "undetermined"
+   ],
+   [
+    [
+     -5.01,
+     5.0
+    ],
+    51.15,
+    "undetermined"
+   ],
+   [
+    [
+     -4.0,
+     4.0
+    ],
+    0.0,
+    "agrees"
+   ],
+   [
+    [
+     -4.0,
+     4.0
+    ],
+    6.2,
+    "agrees"
+   ],
+   [
+    [
+     -4.0,
+     4.0
+    ],
+    51.15,
+    "agrees"
+   ],
+   [
+    [
+     4.0,
+     6.0
+    ],
+    0.0,
+    "undetermined"
+   ],
+   [
+    [
+     4.0,
+     6.0
+    ],
+    6.2,
+    "undetermined"
+   ],
+   [
+    [
+     4.0,
+     6.0
+    ],
+    51.15,
+    "undetermined"
+   ],
+   [
+    [
+     5.0,
+     9.0
+    ],
+    0.0,
+    "undetermined"
+   ],
+   [
+    [
+     5.0,
+     9.0
+    ],
+    6.2,
+    "undetermined"
+   ],
+   [
+    [
+     5.0,
+     9.0
+    ],
+    51.15,
+    "undetermined"
+   ],
+   [
+    [
+     5.01,
+     9.0
+    ],
+    0.0,
+    "differs"
+   ],
+   [
+    [
+     5.01,
+     9.0
+    ],
+    6.2,
+    "differs"
+   ],
+   [
+    [
+     5.01,
+     9.0
+    ],
+    51.15,
+    "differs"
+   ],
+   [
+    [
+     -20.0,
+     20.0
+    ],
+    0.0,
+    "undetermined"
+   ],
+   [
+    [
+     -20.0,
+     20.0
+    ],
+    6.2,
+    "undetermined"
+   ],
+   [
+    [
+     -20.0,
+     20.0
+    ],
+    51.15,
+    "undetermined"
+   ]
+  ],
+  "agreement_none": "undetermined",
+  "classify": [
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    "negative"
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    "small"
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    "inconclusive"
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    "positive"
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    "positive"
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    "inconclusive"
+   ],
+   [
+    null,
+    "inconclusive"
+   ]
+  ],
+  "verdict_layer2": [
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    [
+     -0.05,
+     -0.01
+    ],
+    {
+     "acc_all_class": "negative",
+     "acc_valid_class": "negative",
+     "key": "negative",
+     "layer": 2,
+     "note": "",
+     "words": "contradicted (direction reversed)"
+    }
+   ],
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    [
+     -0.029,
+     0.029
+    ],
+    {
+     "acc_all_class": "negative",
+     "acc_valid_class": "small",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    [
+     -0.03,
+     0.02
+    ],
+    {
+     "acc_all_class": "negative",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    [
+     0.001,
+     0.02
+    ],
+    {
+     "acc_all_class": "negative",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    [
+     0.01,
+     0.2
+    ],
+    {
+     "acc_all_class": "negative",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    [
+     -0.2,
+     0.02
+    ],
+    {
+     "acc_all_class": "negative",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.05,
+     -0.01
+    ],
+    null,
+    {
+     "acc_all_class": "negative",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    [
+     -0.05,
+     -0.01
+    ],
+    {
+     "acc_all_class": "small",
+     "acc_valid_class": "negative",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    [
+     -0.029,
+     0.029
+    ],
+    {
+     "acc_all_class": "small",
+     "acc_valid_class": "small",
+     "key": "small",
+     "layer": 2,
+     "note": "",
+     "words": "not replicated (effect absent or below 3 points: CI within (-3, +3) points)"
+    }
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    [
+     -0.03,
+     0.02
+    ],
+    {
+     "acc_all_class": "small",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    [
+     0.001,
+     0.02
+    ],
+    {
+     "acc_all_class": "small",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    [
+     0.01,
+     0.2
+    ],
+    {
+     "acc_all_class": "small",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    [
+     -0.2,
+     0.02
+    ],
+    {
+     "acc_all_class": "small",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.029,
+     0.029
+    ],
+    null,
+    {
+     "acc_all_class": "small",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    [
+     -0.05,
+     -0.01
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "negative",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    [
+     -0.029,
+     0.029
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "small",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    [
+     -0.03,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "upper bound below 3 points but lower bound at or below -3 points: a gain of 3 points or more is excluded, a reversal of 3 points or more is not",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    [
+     0.001,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    [
+     0.01,
+     0.2
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    [
+     -0.2,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "upper bound below 3 points but lower bound at or below -3 points: a gain of 3 points or more is excluded, a reversal of 3 points or more is not",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    [
+     -0.03,
+     0.02
+    ],
+    null,
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    [
+     -0.05,
+     -0.01
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "negative",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    [
+     -0.029,
+     0.029
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "small",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    [
+     -0.03,
+     0.02
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    [
+     0.001,
+     0.02
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "positive",
+     "key": "positive",
+     "layer": 2,
+     "note": "upper bound below 3 points: direction holds, magnitude small",
+     "words": "replicated (direction)"
+    }
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    [
+     0.01,
+     0.2
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "positive",
+     "key": "positive",
+     "layer": 2,
+     "note": "upper bound below 3 points: direction holds, magnitude small",
+     "words": "replicated (direction)"
+    }
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    [
+     -0.2,
+     0.02
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.001,
+     0.02
+    ],
+    null,
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    [
+     -0.05,
+     -0.01
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "negative",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    [
+     -0.029,
+     0.029
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "small",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    [
+     -0.03,
+     0.02
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    [
+     0.001,
+     0.02
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "positive",
+     "key": "positive",
+     "layer": 2,
+     "note": "",
+     "words": "replicated (direction)"
+    }
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    [
+     0.01,
+     0.2
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "positive",
+     "key": "positive",
+     "layer": 2,
+     "note": "",
+     "words": "replicated (direction)"
+    }
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    [
+     -0.2,
+     0.02
+    ],
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     0.01,
+     0.2
+    ],
+    null,
+    {
+     "acc_all_class": "positive",
+     "acc_valid_class": "inconclusive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    [
+     -0.05,
+     -0.01
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "negative",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    [
+     -0.029,
+     0.029
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "small",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    [
+     -0.03,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "upper bound below 3 points but lower bound at or below -3 points: a gain of 3 points or more is excluded, a reversal of 3 points or more is not",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    [
+     0.001,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    [
+     0.01,
+     0.2
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    [
+     -0.2,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "upper bound below 3 points but lower bound at or below -3 points: a gain of 3 points or more is excluded, a reversal of 3 points or more is not",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    [
+     -0.2,
+     0.02
+    ],
+    null,
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    null,
+    [
+     -0.05,
+     -0.01
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "negative",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    null,
+    [
+     -0.029,
+     0.029
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "small",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    null,
+    [
+     -0.03,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    null,
+    [
+     0.001,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    null,
+    [
+     0.01,
+     0.2
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "positive",
+     "key": "missing",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (missing-output sensitive)"
+    }
+   ],
+   [
+    null,
+    [
+     -0.2,
+     0.02
+    ],
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ],
+   [
+    null,
+    null,
+    {
+     "acc_all_class": "inconclusive",
+     "acc_valid_class": "inconclusive",
+     "key": "inconclusive",
+     "layer": 2,
+     "note": "",
+     "words": "inconclusive (neither the direction nor its absence shown)"
+    }
+   ]
+  ]
+ },
+ "note": "written from the analysis code after DD-058 (the primary difference iterates its repositories in sorted order); analyse() and render() otherwise as on main 7d4b9f7; the first record (commit f005b5f) was written from 7d4b9f7 itself; invented mock fixtures of tests/test_layer2_gate_fix.py; no real run was read",
+ "sources_sha256": {
+  "oracle_cls/aggregate.py": "60dfc0d682b8dd4b0aaa56f1bb89838facb0f1ddbe80ddf4e759c7e7a013fb89",
+  "oracle_cls/layer2.py": "13ccee06b7f5bb8bdde667929ec9a7058a48b2713238148a3d17faa933cd7bb9",
+  "oracle_cls/stats.py": "0da89fd4c04779f1d619e239bf896250ab976231f3c91d4b0cc157b3e4ba19ae",
+  "scripts/layer2_analyse.py": "da28ab4ded12cc157880b95ed804e067623b8f7ae2eee7270336e24f23e08f44"
+ }
+}
